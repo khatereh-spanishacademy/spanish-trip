@@ -260,7 +260,7 @@ function renderVocab(){
       const dot = el("span", "dot"); dot.style.background = st.dots[k] || st.bg; row.appendChild(dot);
       const tx = el("div", "txt");
       tx.appendChild(el("div", "es", w.es));
-      const meta = el("div", "meta"); meta.appendChild(el("span", "pr", w.pr)); meta.appendChild(el("span", "tr", w.en)); tx.appendChild(meta);
+      const meta = el("div", "meta"); meta.appendChild(el("span", "tr", w.en)); tx.appendChild(meta);
       const pb = playBtn(w); pb.style.setProperty("--tc", st.bg);
       row.appendChild(tx); row.appendChild(pb);
       s.appendChild(row);
@@ -307,7 +307,7 @@ function flash(){
     const w = words[i];
     const card = el("button", "flash" + (flipped ? " back-side" : "")); card.type = "button";
     if (!flipped){ card.appendChild(el("div", "big", w.es)); card.appendChild(el("div", "hint", "Tap to see the meaning")); }
-    else { card.appendChild(el("div", "big", w.en)); const pr = el("span", "pr", w.pr); pr.style.cssText = "font-family:Lora,serif;font-style:italic;font-size:18px"; card.appendChild(pr); }
+    else { card.appendChild(el("div", "big", w.en)); }
     card.addEventListener("click", () => { flipped = !flipped; draw(); });
     p.appendChild(card);
     const r = el("div", "row");
