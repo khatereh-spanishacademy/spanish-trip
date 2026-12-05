@@ -1,0 +1,1 @@
+Pon aquí tus audios, con los nombres de LISTA_DE_AUDIOS.txt (por ejemplo 01-hola.m4a).

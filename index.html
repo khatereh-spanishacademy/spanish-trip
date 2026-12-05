@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spanish for Your Trip to Spain · @Spanish_with_Khatereh</title>
+<meta name="description" content="Free Spanish travel vocabulary with audio, games and exercises, by @Spanish_with_Khatereh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&family=Lora:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2B2440;--cream:#FFFCF5;--lilac:#C9B8EC;--sky:#CDE9F8;--lemon:#F6F0A4;--pista:#CFE9AE;--sand:#F3E9D8;--muted:#5E5776;--ok:#1E6B3A;--bad:#A2312B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Poppins,system-ui,sans-serif;font-size:17px;line-height:1.5}
+a{color:var(--ink)}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding:28px 0 8px;text-align:center}
+.handle{display:inline-block;background:var(--pista);border:2px solid var(--ink);border-radius:99px;padding:2px 14px;font-weight:700;font-size:14px;text-decoration:none}
+h1{font-size:clamp(32px,8vw,52px);line-height:1.05;margin:14px 0 6px;letter-spacing:-1px}
+.sub{font-family:Lora,serif;font-style:italic;font-size:19px;margin:0 0 6px}
+nav{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:2px solid var(--ink)}
+nav .wrap{display:flex;gap:8px;padding-top:10px;padding-bottom:10px}
+nav button{flex:1;min-height:48px;border:2px solid var(--ink);border-radius:14px;background:#fff;font-weight:700;font-size:16px;box-shadow:0 3px 0 var(--ink)}
+nav button[aria-current="true"]{background:var(--lemon)}
+main{padding:18px 0 60px}
+.hidden{display:none!important}
+.intro{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 16px;margin-bottom:18px}
+.intro p{margin:4px 0}
+.pdf{display:inline-flex;align-items:center;gap:8px;margin-top:8px;background:var(--lilac);border:2px solid var(--ink);border-radius:12px;padding:8px 14px;font-weight:700;text-decoration:none;box-shadow:0 3px 0 var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-bottom:6px}
+.chip{flex:none;border:2px solid var(--ink);border-radius:99px;background:#fff;padding:6px 14px;font-weight:500;font-size:15px;min-height:42px}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.topic{margin:0 0 26px}
+.thead{border:2.5px solid var(--ink);border-radius:20px;padding:14px 18px;box-shadow:0 5px 0 var(--ink);margin-bottom:12px}
+.num{display:inline-block;background:var(--ink);color:var(--cream);font-size:13px;font-weight:700;letter-spacing:2px;border-radius:99px;padding:0 10px}
+.thead h2{margin:4px 0 0;font-size:26px;line-height:1.1}
+.thead .en{font-family:Lora,serif;font-style:italic;font-size:17px}
+.word{display:flex;align-items:center;gap:12px;background:#fff;border:2px solid var(--ink);border-radius:16px;padding:10px 12px;margin-bottom:8px}
+.word .txt{flex:1;min-width:0}
+.word .es{font-size:23px;font-weight:700;line-height:1.2}
+.word .pr{display:inline-block;font-family:Lora,serif;font-style:italic;font-size:15px;background:#EEE8FA;border-radius:99px;padding:0 10px;margin-top:3px}
+.word .tr{font-size:16px;color:var(--muted)}
+.play{flex:none;width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:var(--sky);display:grid;place-items:center;box-shadow:0 3px 0 var(--ink)}
+.play:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.play[disabled]{opacity:.35;cursor:not-allowed;box-shadow:none}
+.play.playing{background:var(--lemon)}
+.tip{background:var(--lemon);border:2px dashed var(--ink);border-radius:16px;padding:10px 14px;font-size:15.5px;margin-top:4px}
+.tip b.lab{display:inline-block;background:var(--ink);color:var(--lemon);border-radius:99px;padding:0 9px;font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-right:6px}
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:560px){.cards{grid-template-columns:1fr 1fr}}
+.gcard{text-align:left;border:2.5px solid var(--ink);border-radius:20px;padding:16px;box-shadow:0 5px 0 var(--ink);min-height:110px}
+.gcard h3{margin:0 0 4px;font-size:21px}
+.gcard p{margin:0;font-size:15px}
+.panel{background:#fff;border:2.5px solid var(--ink);border-radius:22px;padding:18px;box-shadow:0 5px 0 var(--ink)}
+.back{border:none;background:none;font-weight:700;padding:8px 0;margin-bottom:8px;min-height:44px}
+.bar{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:12px;font-size:15px}
+.prog{height:10px;border:2px solid var(--ink);border-radius:99px;overflow:hidden;margin-bottom:14px}
+.prog i{display:block;height:100%;background:var(--pista)}
+.big{font-size:clamp(30px,8vw,42px);font-weight:700;text-align:center;line-height:1.15;margin:10px 0}
+.center{text-align:center}
+.opts{display:grid;gap:10px;margin-top:14px}
+.opt{min-height:56px;border:2px solid var(--ink);border-radius:14px;background:var(--cream);font-size:18px;font-weight:500;padding:8px 12px;text-align:left}
+.opt.right{background:var(--pista)}
+.opt.wrong{background:#F7C9C4}
+.btn{min-height:50px;border:2px solid var(--ink);border-radius:14px;background:var(--lemon);font-weight:700;font-size:17px;padding:8px 18px;box-shadow:0 3px 0 var(--ink)}
+.btn.alt{background:#fff}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.flash{min-height:230px;border:2.5px solid var(--ink);border-radius:22px;background:var(--sky);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;width:100%;box-shadow:0 5px 0 var(--ink)}
+.flash.back-side{background:var(--lemon)}
+.flash .hint{font-size:14px;color:var(--muted);margin-top:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{min-height:72px;border:2px solid var(--ink);border-radius:14px;background:var(--cream);font-weight:700;font-size:16px;padding:6px 8px;line-height:1.2}
+.tile.es{background:var(--sky)}
+.tile.sel{outline:4px solid var(--ink);outline-offset:-2px;background:var(--lemon)}
+.tile.done{visibility:hidden}
+.feedback{min-height:28px;font-weight:700;text-align:center;margin-top:10px}
+.feedback.ok{color:var(--ok)}.feedback.no{color:var(--bad)}
+label.lbl{display:block;font-weight:700;margin:12px 0 6px}
+input.ans{width:100%;min-height:54px;border:2px solid var(--ink);border-radius:14px;padding:8px 14px;font:inherit;font-size:20px;background:var(--cream)}
+.slots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;min-height:58px;border-bottom:3px dashed var(--ink);padding-bottom:8px}
+.letter{width:48px;height:52px;border:2px solid var(--ink);border-radius:12px;background:var(--lilac);font-weight:700;font-size:22px}
+.letter.used{visibility:hidden}
+.slot{width:40px;height:50px;display:grid;place-items:center;font-weight:700;font-size:24px}
+.end{font-size:20px;text-align:center}
+footer{text-align:center;font-size:14px;color:var(--muted);padding:20px 0 40px;border-top:2px dashed #E6DCC8}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="handle" href="https://www.instagram.com/spanish_with_khatereh/">@Spanish_with_Khatereh</a>
+  <h1>Spanish for Your Trip to Spain</h1>
+  <p class="sub">Listen, play and practise before you fly</p>
+</header>
+
+<nav aria-label="Secciones"><div class="wrap">
+  <button type="button" data-tab="vocab" aria-current="true">Vocabulario</button>
+  <button type="button" data-tab="games" aria-current="false">Juegos</button>
+  <button type="button" data-tab="exercises" aria-current="false">Ejercicios</button>
+</div></nav>
+
+<main class="wrap">
+  <!-- VOCABULARIO -->
+  <section id="vocab">
+    <div class="intro">
+      <p><b>Tap ▶ to hear how I say each word.</b> The syllable in CAPITAL LETTERS is the one you stress.</p>
+      <a class="pdf" id="pdfLink" href="guia.pdf" download>Download the PDF guide</a>
+    </div>
+    <div class="chips" id="vocabChips" role="group" aria-label="Topics"></div>
+    <div id="vocabList"></div>
+  </section>
+
+  <!-- JUEGOS -->
+  <section id="games" class="hidden">
+    <div id="gameMenu">
+      <div class="chips" id="gameChips" role="group" aria-label="Topics"></div>
+      <div class="cards">
+        <button type="button" class="gcard" style="background:var(--sky)" data-game="flash"><h3>Flashcards</h3><p>See the word, guess, flip the card.</p></button>
+        <button type="button" class="gcard" style="background:var(--lilac)" data-game="quiz"><h3>Quiz</h3><p>10 questions. Pick the right meaning.</p></button>
+        <button type="button" class="gcard" style="background:var(--pista)" data-game="pairs"><h3>Parejas</h3><p>Match Spanish and English as fast as you can.</p></button>
+        <button type="button" class="gcard" style="background:var(--lemon)" data-game="listen"><h3>Escucha</h3><p>Listen to my voice and choose the word.</p></button>
+      </div>
+    </div>
+    <div id="gameArea" class="hidden"></div>
+  </section>
+
+  <!-- EJERCICIOS -->
+  <section id="exercises" class="hidden">
+    <div id="exMenu">
+      <div class="chips" id="exChips" role="group" aria-label="Topics"></div>
+      <div class="cards">
+        <button type="button" class="gcard" style="background:var(--sand)" data-ex="write"><h3>Escribe en español</h3><p>Read the English, write it in Spanish.</p></button>
+        <button type="button" class="gcard" style="background:var(--sky)" data-ex="scramble"><h3>Ordena las letras</h3><p>Put the letters in the right order.</p></button>
+        <button type="button" class="gcard" style="background:var(--lilac)" data-ex="reverse"><h3>¿Cómo se dice?</h3><p>Read the English, pick the Spanish.</p></button>
+        <button type="button" class="gcard" style="background:var(--lemon)" data-ex="tips"><h3>Spain tips</h3><p>True or false? Test what you know about Spain.</p></button>
+      </div>
+    </div>
+    <div id="exArea" class="hidden"></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  Made with love by <b>Khatereh</b> · <a href="https://www.instagram.com/spanish_with_khatereh/">Instagram</a> · <a href="https://www.tiktok.com/@spanish_with_khatereh">TikTok</a><br>
+  Please don’t repost without credit.
+</footer>
+
+<script>
+const TOPICS = [{"n": "01", "es": "Lo básico", "en": "The basics", "tip": "You will hear vale about 500 times a day. Say it back and you already sound local.", "words": [["Hola", "O-la", "Hi / Hello", "01-hola"], ["Buenos días", "BWE-nos DEE-as", "Good morning", "02-buenos-dias"], ["Buenas tardes", "BWE-nas TAR-des", "Good afternoon", "03-buenas-tardes"], ["Por favor", "por fa-BOR", "Please", "04-por-favor"], ["Gracias", "GRA-thyas", "Thank you", "05-gracias"], ["De nada", "de NA-da", "You're welcome", "06-de-nada"], ["Perdón", "per-DON", "Excuse me / Sorry", "07-perdon"], ["Vale", "BA-le", "OK", "08-vale"], ["Hasta luego", "AS-ta LWE-go", "See you later / Bye", "09-hasta-luego"]]}, {"n": "02", "es": "En el aeropuerto", "en": "At the airport", "tip": "Salida means exit. It is not a salad, so please don’t try to order one.", "words": [["El aeropuerto", "a-e-ro-PWER-to", "the airport", "10-el-aeropuerto"], ["El pasaporte", "pa-sa-POR-te", "the passport", "11-el-pasaporte"], ["La maleta", "ma-LE-ta", "the suitcase", "12-la-maleta"], ["El vuelo", "BWE-lo", "the flight", "13-el-vuelo"], ["La salida", "sa-LEE-da", "the exit / departure", "14-la-salida"], ["La llegada", "ye-GA-da", "the arrival", "15-la-llegada"], ["¿Dónde está…?", "DON-de es-TA", "Where is…?", "16-donde-esta"]]}, {"n": "03", "es": "Moverse por la ciudad", "en": "Getting around", "tip": "In Spain a ticket is a billete. In Latin America you’ll often hear boleto. Same ticket, different passport.", "words": [["El metro", "ME-tro", "the subway", "17-el-metro"], ["El billete", "bee-YE-te", "the ticket", "18-el-billete"], ["La estación", "es-ta-THYON", "the station", "19-la-estacion"], ["La calle", "KA-ye", "the street", "20-la-calle"], ["A la derecha", "a la de-RE-cha", "to the right", "21-a-la-derecha"], ["A la izquierda", "a la eeth-KYER-da", "to the left", "22-a-la-izquierda"], ["Todo recto", "TO-do REK-to", "straight ahead", "23-todo-recto"], ["¿Está lejos?", "es-TA LE-hos", "Is it far?", "24-esta-lejos"]]}, {"n": "04", "es": "En el hotel", "en": "At the hotel", "tip": "Floor 0 is the ground floor (planta baja). So the “first floor” in Spain is one level up. Your legs will notice.", "words": [["El hotel", "o-TEL", "the hotel (the h is silent!)", "25-el-hotel"], ["La habitación", "a-bee-ta-THYON", "the room", "26-la-habitacion"], ["La llave", "YA-be", "the key", "27-la-llave"], ["Tengo una reserva", "TEN-go OO-na re-SER-ba", "I have a reservation", "28-tengo-una-reserva"], ["El desayuno", "de-sa-YOO-no", "breakfast", "29-el-desayuno"], ["El ascensor", "as-then-SOR", "the elevator", "30-el-ascensor"], ["¿A qué hora…?", "a ke O-ra", "At what time…?", "31-a-que-hora"]]}, {"n": "05", "es": "En el bar y el restaurante", "en": "At the bar and restaurant", "tip": "Lunch is around 2 pm and dinner around 9-10 pm. Show up for dinner at 6 pm and you may have the restaurant all to yourself.", "words": [["La carta", "KAR-ta", "the menu", "32-la-carta"], ["¿Me pones…?", "me PO-nes", "Can I have…? (to order)", "33-me-pones"], ["Un café con leche", "ka-FE kon LE-che", "coffee with milk", "34-un-cafe-con-leche"], ["Una caña", "KA-nya", "a small draft beer", "35-una-cana"], ["El agua", "A-gwa", "water", "36-el-agua"], ["El menú del día", "me-NOO del DEE-a", "the set lunch menu", "37-el-menu-del-dia"], ["La cuenta", "KWEN-ta", "the check", "38-la-cuenta"], ["¡Está riquísimo!", "es-TA ree-KEE-see-mo", "It’s delicious!", "39-esta-riquisimo"]]}, {"n": "06", "es": "De compras", "en": "Shopping", "tip": "Many small shops close for a few hours in the afternoon. It’s not personal. It’s lunch.", "words": [["¿Cuánto cuesta?", "KWAN-to KWES-ta", "How much is it?", "40-cuanto-cuesta"], ["Barato / caro", "ba-RA-to / KA-ro", "cheap / expensive", "41-barato-caro"], ["¿Puedo pagar con tarjeta?", "PWE-do pa-GAR kon tar-HE-ta", "Can I pay by card?", "42-puedo-pagar-con-tarjeta"], ["Solo estoy mirando", "SO-lo es-TOY mee-RAN-do", "I’m just looking", "43-solo-estoy-mirando"], ["La talla", "TA-ya", "the size (clothes)", "44-la-talla"], ["Abierto / cerrado", "a-BYER-to / the-RRA-do", "open / closed", "45-abierto-cerrado"]]}, {"n": "07", "es": "Si necesitas ayuda", "en": "If you need help", "tip": "The emergency number in Spain (and all of Europe) is 112. Save it in your phone before you fly.", "words": [["¡Ayuda!", "a-YOO-da", "Help!", "46-ayuda"], ["La farmacia", "far-MA-thya", "the pharmacy", "47-la-farmacia"], ["El baño / los servicios", "BA-nyo / ser-BEE-thyos", "the bathroom / restrooms", "48-el-bano-los-servicios"], ["No entiendo", "no en-TYEN-do", "I don’t understand", "49-no-entiendo"], ["¿Habla inglés?", "A-bla een-GLES", "Do you speak English?", "50-habla-ingles"], ["Más despacio, por favor", "mas des-PA-thyo", "Slower, please", "51-mas-despacio-por-favor"], ["Me duele aquí", "me DWE-le a-KEE", "It hurts here", "52-me-duele-aqui"]]}];
+const TIPS = [{"q": "In Spain, people say «vale» a lot. It means OK.", "a": true}, {"q": "«La salida» is a kind of salad.", "a": false}, {"q": "In Spain, a train or metro ticket is «un billete».", "a": true}, {"q": "In a Spanish hotel, the «first floor» is the ground floor.", "a": false}, {"q": "In Spain, dinner is usually around 9-10 pm.", "a": true}, {"q": "Lunch in Spain is usually at 12 noon.", "a": false}, {"q": "Many small shops close for a few hours in the afternoon.", "a": true}, {"q": "The emergency number in Spain is 911.", "a": false}, {"q": "The emergency number in Spain is 112.", "a": true}, {"q": "In «El hotel», you pronounce the h.", "a": false}];
+const AUDIO_DIR = "audio/";
+const EXTS = [".mp3", ".m4a"];
+
+const ALL = [];
+TOPICS.forEach(t => t.words.forEach(w => ALL.push({es:w[0], pr:w[1], en:w[2], file:w[3], topic:t.n})));
+const byFile = Object.fromEntries(ALL.map(w => [w.file, w]));
+
+/* ---------- audio ---------- */
+const audioSrc = {};          // file -> working url or null
+let current = null;
+function probe(file){
+  if (file in audioSrc) return Promise.resolve(audioSrc[file]);
+  return new Promise(res => {
+    let i = 0;
+    const tryNext = () => {
+      if (i >= EXTS.length){ audioSrc[file] = null; return res(null); }
+      const url = AUDIO_DIR + file + EXTS[i++];
+      const a = new Audio(); a.preload = "metadata";
+      a.addEventListener("loadedmetadata", () => { audioSrc[file] = url; res(url); }, {once:true});
+      a.addEventListener("error", tryNext, {once:true});
+      a.src = url;
+    };
+    tryNext();
+  });
+}
+function play(file, btn){
+  const url = audioSrc[file]; if (!url) return;
+  if (current){ current.pause(); document.querySelectorAll(".play.playing").forEach(b => b.classList.remove("playing")); }
+  current = new Audio(url);
+  if (btn){ btn.classList.add("playing"); current.addEventListener("ended", () => btn.classList.remove("playing")); }
+  current.play().catch(() => btn && btn.classList.remove("playing"));
+}
+const PLAY_SVG = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="#2B2440"/></svg>';
+function playBtn(w){
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "play"; b.innerHTML = PLAY_SVG; b.disabled = true;
+  b.setAttribute("aria-label", "Listen: " + w.es);
+  b.title = "Audio coming soon";
+  probe(w.file).then(url => { if (url){ b.disabled = false; b.title = "Listen"; } });
+  b.addEventListener("click", () => play(w.file, b));
+  return b;
+}
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[¿?¡!.,…]/g, "").replace(/\s+/g, " ").trim();
+const stripArt = s => s.replace(/^(el|la|los|las|un|una) /, "");
+
+let filter = "all";
+const pool = () => filter === "all" ? ALL : ALL.filter(w => w.topic === filter);
+
+function buildChips(box, onChange){
+  box.innerHTML = "";
+  const mk = (id, label) => {
+    const c = el("button", "chip", label); c.type = "button";
+    c.setAttribute("aria-pressed", String(id === filter));
+    c.addEventListener("click", () => { filter = id; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.id === filter))); onChange && onChange(); });
+    c.dataset.id = id; box.appendChild(c);
+  };
+  mk("all", "All topics");
+  TOPICS.forEach(t => mk(t.n, t.n + " · " + t.es));
+}
+
+/* ---------- tabs ---------- */
+document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-current", String(x === b)));
+  ["vocab", "games", "exercises"].forEach(id => $("#" + id).classList.toggle("hidden", id !== b.dataset.tab));
+  closeGame(); closeEx();
+  window.scrollTo({top: 0});
+}));
+
+/* ---------- vocabulario ---------- */
+const COLORS = ["#C9B8EC", "#CDE9F8", "#CFE9AE", "#F6F0A4", "#C9B8EC", "#CDE9F8", "#CFE9AE"];
+function renderVocab(){
+  const list = $("#vocabList"); list.innerHTML = "";
+  TOPICS.forEach((t, i) => {
+    if (filter !== "all" && filter !== t.n) return;
+    const s = el("div", "topic");
+    const h = el("div", "thead"); h.style.background = COLORS[i % COLORS.length];
+    h.appendChild(el("span", "num", t.n)); h.appendChild(el("h2", null, t.es)); h.appendChild(el("div", "en", t.en));
+    s.appendChild(h);
+    t.words.forEach(r => {
+      const w = byFile[r[3]];
+      const row = el("div", "word");
+      const tx = el("div", "txt");
+      tx.appendChild(el("div", "es", w.es));
+      tx.appendChild(el("span", "pr", w.pr));
+      tx.appendChild(el("div", "tr", w.en));
+      row.appendChild(tx); row.appendChild(playBtn(w));
+      s.appendChild(row);
+    });
+    if (t.tip){ const tip = el("div", "tip"); const lab = el("b", "lab", "¡Ojo! Spain tip"); tip.appendChild(lab); tip.appendChild(document.createTextNode(t.tip)); s.appendChild(tip); }
+    list.appendChild(s);
+  });
+}
+
+/* ---------- juegos ---------- */
+const area = () => $("#gameArea");
+function openGame(name){
+  $("#gameMenu").classList.add("hidden"); area().classList.remove("hidden");
+  ({flash, quiz, pairs, listen})[name]();
+}
+function closeGame(){ $("#gameMenu").classList.remove("hidden"); area().classList.add("hidden"); area().innerHTML = ""; }
+function shell(container, title, back){
+  container.innerHTML = "";
+  const b = el("button", "back", "← Back"); b.type = "button"; b.addEventListener("click", back);
+  container.appendChild(b);
+  const p = el("div", "panel"); container.appendChild(p);
+  p.appendChild(el("h2", "center", title)).style.margin = "0 0 8px";
+  return p;
+}
+function progress(p, i, n, score){
+  const bar = el("div", "bar"); bar.appendChild(el("span", null, (i + 1) + " / " + n)); if (score != null) bar.appendChild(el("span", null, "★ " + score));
+  const pr = el("div", "prog"); const fill = el("i"); fill.style.width = (100 * i / n) + "%"; pr.appendChild(fill);
+  p.appendChild(bar); p.appendChild(pr);
+}
+function finish(p, text, again, back){
+  p.appendChild(el("p", "end", text));
+  const r = el("div", "row");
+  const a = el("button", "btn", "Play again"); a.type = "button"; a.addEventListener("click", again);
+  const b = el("button", "btn alt", "Choose another"); b.type = "button"; b.addEventListener("click", back);
+  r.append(a, b); p.appendChild(r);
+}
+const cheer = s => s >= 0.9 ? "¡Perfecto!" : s >= 0.7 ? "¡Muy bien!" : s >= 0.5 ? "¡Bien! Keep practising." : "¡Ánimo! Try again.";
+
+function flash(){
+  const words = shuffle(pool()); let i = 0, flipped = false;
+  const draw = () => {
+    const p = shell(area(), "Flashcards", closeGame);
+    progress(p, i, words.length);
+    const w = words[i];
+    const card = el("button", "flash" + (flipped ? " back-side" : "")); card.type = "button";
+    if (!flipped){ card.appendChild(el("div", "big", w.es)); card.appendChild(el("div", "hint", "Tap to see the meaning")); }
+    else { card.appendChild(el("div", "big", w.en)); const pr = el("span", "pr", w.pr); pr.style.cssText = "font-family:Lora,serif;font-style:italic;font-size:18px"; card.appendChild(pr); }
+    card.addEventListener("click", () => { flipped = !flipped; draw(); });
+    p.appendChild(card);
+    const r = el("div", "row");
+    const prev = el("button", "btn alt", "←"); prev.type = "button"; prev.setAttribute("aria-label", "Previous"); prev.disabled = i === 0;
+    prev.addEventListener("click", () => { i--; flipped = false; draw(); });
+    const next = el("button", "btn", i === words.length - 1 ? "Start again" : "Next →"); next.type = "button";
+    next.addEventListener("click", () => { i = (i + 1) % words.length; flipped = false; if (i === 0) words.splice(0, words.length, ...shuffle(words)); draw(); });
+    r.append(prev, playBtn(w), next); p.appendChild(r);
+  };
+  draw();
+}
+
+function mcq(container, title, items, back, opts){
+  // items: [{prompt, answer, choices, file, sub}]
+  let i = 0, score = 0;
+  const draw = () => {
+    const p = shell(container, title, back);
+    if (i >= items.length){ finish(p, cheer(score / items.length) + " " + score + " / " + items.length, () => mcq(container, title, opts.make(), back, opts), back); return; }
+    progress(p, i, items.length, score);
+    const it = items[i];
+    if (it.prompt) p.appendChild(el("div", "big", it.prompt));
+    if (it.sub) p.appendChild(el("p", "center", it.sub));
+    if (it.file){ const r = el("div", "row"); const b = playBtn(byFile[it.file]); b.style.width = b.style.height = "72px"; r.appendChild(b); p.appendChild(r); setTimeout(() => play(it.file, b), 150); }
+    const box = el("div", "opts"); const fb = el("div", "feedback");
+    it.choices.forEach(c => {
+      const o = el("button", "opt", c); o.type = "button";
+      o.addEventListener("click", () => {
+        box.querySelectorAll("button").forEach(x => { x.disabled = true; if (x.textContent === it.answer) x.classList.add("right"); });
+        if (c === it.answer){ score++; fb.textContent = "¡Correcto!"; fb.className = "feedback ok"; }
+        else { o.classList.add("wrong"); fb.textContent = "Not quite. It’s: " + it.answer; fb.className = "feedback no"; }
+        const n = el("button", "btn", "Next →"); n.type = "button"; n.addEventListener("click", () => { i++; draw(); });
+        const r = el("div", "row"); r.appendChild(n); p.appendChild(r); n.focus();
+      });
+      box.appendChild(o);
+    });
+    p.append(box, fb);
+  };
+  draw();
+}
+function distractors(w, key, n){
+  const others = shuffle(ALL.filter(x => x !== w && x[key] !== w[key]));
+  const same = others.filter(x => x.topic === w.topic);
+  return shuffle([...same, ...others]).filter((x, idx, arr) => arr.findIndex(y => y[key] === x[key]) === idx).slice(0, n).map(x => x[key]);
+}
+function quiz(){
+  const make = () => shuffle(pool()).slice(0, 10).map(w => ({prompt: w.es, answer: w.en, choices: shuffle([w.en, ...distractors(w, "en", 3)])}));
+  mcq(area(), "Quiz", make(), closeGame, {make});
+}
+
+function pairs(){
+  const words = shuffle(pool()).slice(0, 6);
+  const tiles = shuffle([...words.map(w => ({k: w.file, t: w.es, es: true})), ...words.map(w => ({k: w.file, t: w.en, es: false}))]);
+  const p = shell(area(), "Parejas", closeGame);
+  p.appendChild(el("p", "center", "Tap a Spanish card (blue), then its English meaning."));
+  const g = el("div", "grid"); const fb = el("div", "feedback");
+  let sel = null, left = words.length, misses = 0; const t0 = Date.now();
+  tiles.forEach(tl => {
+    const b = el("button", "tile" + (tl.es ? " es" : ""), tl.t); b.type = "button";
+    b.addEventListener("click", () => {
+      if (!sel){ sel = {b, tl}; b.classList.add("sel"); return; }
+      if (sel.b === b){ b.classList.remove("sel"); sel = null; return; }
+      if (sel.tl.k === tl.k && sel.tl.es !== tl.es){
+        [sel.b, b].forEach(x => { x.classList.add("done"); x.disabled = true; });
+        play(tl.k); fb.textContent = "¡Sí!"; fb.className = "feedback ok"; left--;
+        if (!left){ const secs = Math.round((Date.now() - t0) / 1000); g.remove(); fb.remove(); finish(p, "¡Muy bien! " + secs + " seconds, " + misses + " mistakes.", pairs, closeGame); }
+      } else { misses++; fb.textContent = "Try again"; fb.className = "feedback no"; }
+      sel.b.classList.remove("sel"); sel = null;
+    });
+    g.appendChild(b);
+  });
+  p.append(g, fb);
+}
+
+function listen(){
+  const p = shell(area(), "Escucha", closeGame);
+  p.appendChild(el("p", "center", "Loading audio…"));
+  Promise.all(pool().map(w => probe(w.file))).then(() => {
+    const ready = pool().filter(w => audioSrc[w.file]);
+    if (ready.length < 4){
+      area().innerHTML = "";
+      const q = shell(area(), "Escucha", closeGame);
+      q.appendChild(el("p", "center", "My voice recordings for these words are coming soon. Try another game for now!"));
+      return;
+    }
+    const make = () => shuffle(ready).slice(0, 10).map(w => ({sub: "Listen and choose the word you hear.", file: w.file, answer: w.es, choices: shuffle([w.es, ...distractors(w, "es", 3)])}));
+    mcq(area(), "Escucha", make(), closeGame, {make});
+  });
+}
+
+/* ---------- ejercicios ---------- */
+const exArea = () => $("#exArea");
+function openEx(name){ $("#exMenu").classList.add("hidden"); exArea().classList.remove("hidden"); ({write, scramble, reverse, tips})[name](); }
+function closeEx(){ $("#exMenu").classList.remove("hidden"); exArea().classList.add("hidden"); exArea().innerHTML = ""; }
+
+function accepted(w){
+  return w.es.split(" / ").flatMap(v => [norm(v), stripArt(norm(v))]).concat([norm(w.es), stripArt(norm(w.es))]);
+}
+function write(){
+  const words = shuffle(pool()).slice(0, 10); let i = 0, score = 0;
+  const draw = () => {
+    const p = shell(exArea(), "Escribe en español", closeEx);
+    if (i >= words.length){ finish(p, cheer(score / words.length) + " " + score + " / " + words.length, write, closeEx); return; }
+    progress(p, i, words.length, score);
+    const w = words[i];
+    p.appendChild(el("div", "big", w.en));
+    const id = "ans" + i;
+    const lab = el("label", "lbl", "Write it in Spanish:"); lab.htmlFor = id;
+    const inp = el("input", "ans"); inp.id = id; inp.autocomplete = "off"; inp.autocapitalize = "none"; inp.spellcheck = false; inp.lang = "es";
+    const fb = el("div", "feedback"); const r = el("div", "row");
+    const check = el("button", "btn", "Check"); check.type = "button";
+    const skip = el("button", "btn alt", "Show answer"); skip.type = "button";
+    const next = () => { i++; draw(); };
+    const done = ok => {
+      inp.disabled = true; check.remove(); skip.remove();
+      fb.className = "feedback " + (ok ? "ok" : "no");
+      fb.textContent = ok ? "¡Correcto! " + w.es : "Answer: " + w.es;
+      if (ok && norm(inp.value) !== norm(w.es) && inp.value.trim().toLowerCase() !== w.es.toLowerCase()) fb.textContent += " (watch the accents!)";
+      const n = el("button", "btn", "Next →"); n.type = "button"; n.addEventListener("click", next); r.append(playBtn(w), n); n.focus();
+    };
+    const go = () => { if (!inp.value.trim()) return; const ok = accepted(w).includes(norm(inp.value)) || accepted(w).includes(stripArt(norm(inp.value))); if (ok) score++; done(ok); };
+    check.addEventListener("click", go); inp.addEventListener("keydown", e => { if (e.key === "Enter") go(); });
+    skip.addEventListener("click", () => done(false));
+    r.append(skip, check);
+    p.append(lab, inp, fb, r); inp.focus();
+  };
+  draw();
+}
+
+function scramble(){
+  const cands = pool().map(w => {
+    const core = stripArt(w.es.toLowerCase()).replace(/[¿?¡!…]/g, "");
+    return (!core.includes(" ") && !core.includes("/") && core.length >= 4 && core.length <= 10) ? {w, core} : null;
+  }).filter(Boolean);
+  const list = shuffle(cands.length >= 3 ? cands : ALL.map(w => ({w, core: stripArt(w.es.toLowerCase()).replace(/[¿?¡!…]/g, "")})).filter(x => !x.core.includes(" ") && !x.core.includes("/") && x.core.length >= 4 && x.core.length <= 10)).slice(0, 8);
+  let i = 0, score = 0;
+  const draw = () => {
+    const p = shell(exArea(), "Ordena las letras", closeEx);
+    if (i >= list.length){ finish(p, cheer(score / list.length) + " " + score + " / " + list.length, scramble, closeEx); return; }
+    progress(p, i, list.length, score);
+    const {w, core} = list[i];
+    p.appendChild(el("p", "center", "Meaning: " + w.en));
+    const letters = [...core]; let mixed = shuffle(letters.map((c, k) => ({c, k})));
+    if (mixed.map(x => x.c).join("") === core) mixed = mixed.reverse();
+    const slots = el("div", "slots"); const pool2 = el("div", "row"); const fb = el("div", "feedback");
+    let built = [];
+    const redraw = () => { slots.innerHTML = ""; built.forEach(x => slots.appendChild(el("div", "slot", x.c))); };
+    mixed.forEach(x => {
+      const b = el("button", "letter", x.c); b.type = "button";
+      b.addEventListener("click", () => {
+        b.classList.add("used"); b.disabled = true; built.push(x); redraw();
+        if (built.length === letters.length){
+          const ok = built.map(y => y.c).join("") === core;
+          fb.className = "feedback " + (ok ? "ok" : "no"); fb.textContent = ok ? "¡Correcto! " + w.es : "Answer: " + w.es;
+          if (ok) score++;
+          undo.remove(); const n = el("button", "btn", "Next →"); n.type = "button"; n.addEventListener("click", () => { i++; draw(); });
+          ctr.append(playBtn(w), n);
+        }
+      });
+      pool2.appendChild(b);
+    });
+    const ctr = el("div", "row");
+    const undo = el("button", "btn alt", "Start over"); undo.type = "button";
+    undo.addEventListener("click", () => { built = []; redraw(); pool2.querySelectorAll("button").forEach(b => { b.disabled = false; b.classList.remove("used"); }); });
+    ctr.appendChild(undo);
+    p.append(slots, pool2, fb, ctr);
+  };
+  draw();
+}
+
+function reverse(){
+  const make = () => shuffle(pool()).slice(0, 10).map(w => ({prompt: w.en, answer: w.es, choices: shuffle([w.es, ...distractors(w, "es", 3)])}));
+  mcq(exArea(), "¿Cómo se dice?", make(), closeEx, {make});
+}
+
+function tips(){
+  const make = () => shuffle(TIPS).map(t => ({sub: t.q, answer: t.a ? "True" : "False", choices: ["True", "False"]}));
+  mcq(exArea(), "Spain tips: true or false?", make(), closeEx, {make});
+}
+
+/* ---------- init ---------- */
+document.querySelectorAll("[data-game]").forEach(b => b.addEventListener("click", () => openGame(b.dataset.game)));
+document.querySelectorAll("[data-ex]").forEach(b => b.addEventListener("click", () => openEx(b.dataset.ex)));
+buildChips($("#vocabChips"), () => { renderVocab(); syncChips(); });
+buildChips($("#gameChips"), syncChips);
+buildChips($("#exChips"), syncChips);
+function syncChips(){ document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.id === filter))); renderVocab(); }
+renderVocab();
+fetch("guia.pdf", {method: "HEAD"}).then(r => { if (!r.ok) $("#pdfLink").classList.add("hidden"); }).catch(() => $("#pdfLink").classList.add("hidden"));
+</script>
+</body>
+</html>

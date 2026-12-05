@@ -1,0 +1,68 @@
+LISTA DE AUDIOS · graba una palabra por archivo y ponle EXACTAMENTE este nombre.
+Formato: .mp3 o .m4a (las notas de voz del móvil valen). Súbelos a la carpeta audio/.
+
+Tema 01 · Lo básico
+  01-hola.m4a   →  Hola
+  02-buenos-dias.m4a   →  Buenos días
+  03-buenas-tardes.m4a   →  Buenas tardes
+  04-por-favor.m4a   →  Por favor
+  05-gracias.m4a   →  Gracias
+  06-de-nada.m4a   →  De nada
+  07-perdon.m4a   →  Perdón
+  08-vale.m4a   →  Vale
+  09-hasta-luego.m4a   →  Hasta luego
+
+Tema 02 · En el aeropuerto
+  10-el-aeropuerto.m4a   →  El aeropuerto
+  11-el-pasaporte.m4a   →  El pasaporte
+  12-la-maleta.m4a   →  La maleta
+  13-el-vuelo.m4a   →  El vuelo
+  14-la-salida.m4a   →  La salida
+  15-la-llegada.m4a   →  La llegada
+  16-donde-esta.m4a   →  ¿Dónde está…?
+
+Tema 03 · Moverse por la ciudad
+  17-el-metro.m4a   →  El metro
+  18-el-billete.m4a   →  El billete
+  19-la-estacion.m4a   →  La estación
+  20-la-calle.m4a   →  La calle
+  21-a-la-derecha.m4a   →  A la derecha
+  22-a-la-izquierda.m4a   →  A la izquierda
+  23-todo-recto.m4a   →  Todo recto
+  24-esta-lejos.m4a   →  ¿Está lejos?
+
+Tema 04 · En el hotel
+  25-el-hotel.m4a   →  El hotel
+  26-la-habitacion.m4a   →  La habitación
+  27-la-llave.m4a   →  La llave
+  28-tengo-una-reserva.m4a   →  Tengo una reserva
+  29-el-desayuno.m4a   →  El desayuno
+  30-el-ascensor.m4a   →  El ascensor
+  31-a-que-hora.m4a   →  ¿A qué hora…?
+
+Tema 05 · En el bar y el restaurante
+  32-la-carta.m4a   →  La carta
+  33-me-pones.m4a   →  ¿Me pones…?
+  34-un-cafe-con-leche.m4a   →  Un café con leche
+  35-una-cana.m4a   →  Una caña
+  36-el-agua.m4a   →  El agua
+  37-el-menu-del-dia.m4a   →  El menú del día
+  38-la-cuenta.m4a   →  La cuenta
+  39-esta-riquisimo.m4a   →  ¡Está riquísimo!
+
+Tema 06 · De compras
+  40-cuanto-cuesta.m4a   →  ¿Cuánto cuesta?
+  41-barato-caro.m4a   →  Barato / caro
+  42-puedo-pagar-con-tarjeta.m4a   →  ¿Puedo pagar con tarjeta?
+  43-solo-estoy-mirando.m4a   →  Solo estoy mirando
+  44-la-talla.m4a   →  La talla
+  45-abierto-cerrado.m4a   →  Abierto / cerrado
+
+Tema 07 · Si necesitas ayuda
+  46-ayuda.m4a   →  ¡Ayuda!
+  47-la-farmacia.m4a   →  La farmacia
+  48-el-bano-los-servicios.m4a   →  El baño / los servicios
+  49-no-entiendo.m4a   →  No entiendo
+  50-habla-ingles.m4a   →  ¿Habla inglés?
+  51-mas-despacio-por-favor.m4a   →  Más despacio, por favor
+  52-me-duele-aqui.m4a   →  Me duele aquí
