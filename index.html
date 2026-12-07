@@ -32,6 +32,8 @@ nav{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:2px so
 nav .wrap{display:flex;gap:8px;padding-top:10px;padding-bottom:10px}
 nav button{flex:1;min-height:48px;border:2px solid var(--ink);border-radius:14px;background:#fff;font-weight:700;font-size:16px;box-shadow:0 3px 0 var(--ink)}
 nav button[aria-current="true"]{background:var(--lemon)}
+nav button{line-height:1.15;padding:6px 4px}
+nav .tr-en{display:block;font-family:Lora,serif;font-style:italic;font-weight:400;font-size:13px}
 main{padding:18px 0 60px}
 .hidden{display:none!important}
 .intro{background:var(--lemon);border:2px dashed var(--ink);border-radius:16px;padding:12px 16px;margin-bottom:18px}
@@ -116,9 +118,9 @@ footer{text-align:center;font-size:14px;color:var(--muted);padding:20px 0 40px;b
 </header>
 
 <nav aria-label="Secciones"><div class="wrap">
-  <button type="button" data-tab="vocab" aria-current="true">Vocabulario</button>
-  <button type="button" data-tab="games" aria-current="false">Juegos</button>
-  <button type="button" data-tab="exercises" aria-current="false">Ejercicios</button>
+  <button type="button" data-tab="vocab" aria-current="true">Vocabulario<span class="tr-en">Vocabulary</span></button>
+  <button type="button" data-tab="games" aria-current="false">Juegos<span class="tr-en">Games</span></button>
+  <button type="button" data-tab="exercises" aria-current="false">Ejercicios<span class="tr-en">Exercises</span></button>
 </div></nav>
 
 <main class="wrap">
