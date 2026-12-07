@@ -63,6 +63,6 @@ Tema 07 · Si necesitas ayuda
   47-la-farmacia.m4a   →  La farmacia
   48-el-bano-los-servicios.m4a   →  El baño / los servicios
   49-no-entiendo.m4a   →  No entiendo
-  50-habla-ingles.m4a   →  ¿Habla inglés?
+  50-habla-ingles.m4a   →  ¿Hablas inglés?
   51-mas-despacio-por-favor.m4a   →  Más despacio, por favor
   52-me-duele-aqui.m4a   →  Me duele aquí
