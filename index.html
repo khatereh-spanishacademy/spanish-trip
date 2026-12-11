@@ -263,6 +263,9 @@ const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--){ co
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[¿?¡!.,…]/g, "").replace(/\s+/g, " ").trim();
 const stripArt = s => s.replace(/^(el|la|los|las|un|una) /, "");
+/* para juegos: palabra sin artículo (La maleta → Maleta · the suitcase → suitcase) */
+const bareEs = es => { const t = es.split(" / ").map(v => v.replace(/^(el|la|los|las|un|una) /i, "")).join(" / "); return t.charAt(0).toUpperCase() + t.slice(1); };
+const bareEn = en => en.split(" / ").map(v => v.replace(/^(the|a|an) /i, "")).join(" / ");
 
 let filter = "all";
 const pool = () => filter === "all" ? ALL : ALL.filter(w => w.topic === filter);
@@ -376,8 +379,8 @@ function flash(){
     progress(p, i, words.length);
     const w = words[i];
     const card = el("button", "flash" + (flipped ? " back-side" : "")); card.type = "button";
-    if (!flipped){ card.appendChild(el("div", "big", w.es)); card.appendChild(el("div", "hint", "Tap to see the meaning")); }
-    else { card.appendChild(el("div", "big", w.en)); }
+    if (!flipped){ card.appendChild(el("div", "big", bareEs(w.es))); card.appendChild(el("div", "hint", "Tap to see the meaning")); }
+    else { card.appendChild(el("div", "big", bareEn(w.en))); }
     card.addEventListener("click", () => { flipped = !flipped; draw(); });
     p.appendChild(card);
     const r = el("div", "row");
@@ -406,8 +409,8 @@ function mcq(container, title, items, back, opts){
       const o = el("button", "opt", c); o.type = "button";
       o.addEventListener("click", () => {
         box.querySelectorAll("button").forEach(x => { x.disabled = true; if (x.textContent === it.answer) x.classList.add("right"); });
-        if (c === it.answer){ score++; fb.textContent = "¡Correcto!"; fb.className = "feedback ok"; }
-        else { o.classList.add("wrong"); fb.textContent = "Not quite. It’s: " + it.answer; fb.className = "feedback no"; }
+        if (c === it.answer){ score++; fb.textContent = it.full ? "¡Correcto! " + it.full : "¡Correcto!"; fb.className = "feedback ok"; }
+        else { o.classList.add("wrong"); fb.textContent = "Not quite. It’s: " + (it.full || it.answer); fb.className = "feedback no"; }
         const n = el("button", "btn", "Next →"); n.type = "button"; n.addEventListener("click", () => { i++; draw(); });
         const r = el("div", "row"); r.appendChild(n); p.appendChild(r); n.focus();
       });
@@ -430,8 +433,8 @@ function quiz(){
 function pairs(){
   const words = shuffle(pool()).slice(0, 6);
   // dos columnas: español a la izquierda, inglés a la derecha (cada una en su propio orden)
-  const colEs = shuffle(words.map(w => ({k: w.file, t: w.es, es: true})));
-  const colEn = shuffle(words.map(w => ({k: w.file, t: w.en, es: false})));
+  const colEs = shuffle(words.map(w => ({k: w.file, t: bareEs(w.es), es: true})));
+  const colEn = shuffle(words.map(w => ({k: w.file, t: bareEn(w.en), es: false})));
   const p = shell(area(), "Parejas", closeGame);
   p.appendChild(el("p", "center", "Tap a Spanish word, then its English meaning."));
   const g = el("div", "pairs"); const fb = el("div", "feedback");
@@ -469,7 +472,13 @@ function listen(){
       q.appendChild(el("p", "center", "My voice recordings for these words are coming soon. Try another game for now!"));
       return;
     }
-    const make = () => shuffle(ready).slice(0, 10).map(w => ({sub: "Listen and choose the word you hear.", file: w.file, answer: w.es, choices: shuffle([w.es, ...distractors(w, "es", 3)])}));
+    // en las opciones se quita el artículo (el maleta → Maleta); en la respuesta se muestra completo (La maleta)
+    const bare = bareEs;
+    const make = () => shuffle(ready).slice(0, 10).map(w => {
+      const opts = [bare(w.es)];
+      distractors(w, "es", 8).map(bare).forEach(d => { if (opts.length < 4 && !opts.includes(d)) opts.push(d); });
+      return {sub: "Listen and choose the word you hear.", file: w.file, answer: bare(w.es), full: w.es, choices: shuffle(opts)};
+    });
     mcq(area(), "Escucha", make(), closeGame, {make});
   });
 }
