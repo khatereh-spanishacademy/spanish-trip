@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speak Like a Local in Spain · @Spanish_with_Khatereh</title>
+<meta name="description" content="50 colloquial expressions from Spain (B1-B2) with audio, examples, games and exercises, by @Spanish_with_Khatereh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&family=Lora:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2B2440;--cream:#FFFCF5;--lilac:#C9B8EC;--sky:#CDE9F8;--lemon:#F6F0A4;--pista:#CFE9AE;--sand:#F3E9D8;--muted:#5E5776;--ok:#1E6B3A;--bad:#A2312B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Poppins,system-ui,sans-serif;font-size:17px;line-height:1.5}
+a{color:var(--ink)}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.cover{background:var(--lilac);border-bottom:2.5px solid var(--ink);overflow:hidden}
+.coverin{position:relative;padding-top:26px;padding-bottom:22px}
+.badge{display:inline-block;background:var(--ink);color:var(--lemon);font-weight:700;padding:5px 14px;border-radius:99px;font-size:13px;letter-spacing:1px}
+.sun{position:absolute;right:6px;top:14px;width:120px}
+h1{font-size:clamp(40px,11vw,64px);line-height:.98;margin:26px 0 0;letter-spacing:-1.5px}
+.hl{background:linear-gradient(transparent 55%,var(--lemon) 55%);padding:0 4px}
+.sub{font-family:Lora,serif;font-style:italic;font-size:22px;margin:14px 0 0}
+/* textos informativos (no son enlaces): sin borde ni sombra */
+.feats{list-style:none;display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:16px 0 0;padding:0;font-weight:500;font-size:15px}
+.feats li{font-weight:700;background:linear-gradient(transparent 50%,var(--hc) 50%);padding:0 4px}
+.feats li::before{content:"✓";margin-right:6px}
+.art{display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px}
+.art svg{width:52%;max-width:260px}
+.art .fan{width:36%;max-width:180px;transform:rotate(-8deg)}
+/* enlaces: aspecto de botón (borde + sombra), como el resto de botones */
+.handle{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#FFCEFB;border:2px solid var(--ink);border-radius:14px;padding:8px 14px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 3px 0 var(--ink);min-height:44px}
+.handle:active,.pdf:active,.flinks a:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.handle .ext{font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:2px solid var(--ink)}
+nav .wrap{display:flex;gap:8px;padding-top:10px;padding-bottom:10px}
+nav button{flex:1;min-height:48px;border:2px solid var(--ink);border-radius:14px;background:#fff;font-weight:700;font-size:16px;box-shadow:0 3px 0 var(--ink)}
+nav button[aria-current="true"]{background:var(--lemon)}
+nav button{line-height:1.15;padding:6px 4px}
+nav .tr-en{display:block;font-family:Lora,serif;font-style:italic;font-weight:400;font-size:13px}
+main{padding:18px 0 60px}
+.hidden{display:none!important}
+.intro{background:var(--lemon);border:2px dashed var(--ink);border-radius:16px;padding:12px 16px;margin-bottom:18px}
+.intro p{margin:4px 0}
+.pdf{display:inline-flex;align-items:center;gap:8px;margin-top:8px;background:var(--lilac);border:2px solid var(--ink);border-radius:12px;padding:8px 14px;font-weight:700;text-decoration:none;box-shadow:0 3px 0 var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-bottom:6px}
+.chip{flex:none;border:2px solid var(--ink);border-radius:99px;background:#fff;padding:6px 14px;font-weight:500;font-size:15px;min-height:42px}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.topic{margin:0 0 26px}
+.thead{border:2.5px solid var(--ink);border-radius:22px;padding:14px 14px 14px 20px;box-shadow:0 5px 0 var(--ink);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.thead svg{flex:none;width:118px;height:94px}
+.num{display:inline-block;background:var(--ink);color:var(--cream);font-size:12px;font-weight:700;letter-spacing:2px;border-radius:99px;padding:1px 10px;margin-bottom:6px}
+.thead h2{margin:0;font-size:28px;line-height:1.05;letter-spacing:-.5px}
+.thead .en{font-family:Lora,serif;font-style:italic;font-size:17px}
+.word{display:flex;align-items:center;gap:10px;padding:9px 6px;border-bottom:1.5px dashed #E6DCC8}
+.word .dot{flex:none;align-self:flex-start;margin-top:9px;width:14px;height:14px;border-radius:50%;border:2px solid var(--ink)}
+.word .txt{flex:1;min-width:0}
+.word .es{font-size:23px;font-weight:700;line-height:1.2}
+.word .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:3px}
+.word .pr{display:inline-block;font-family:Lora,serif;font-style:italic;font-size:15px;background:#EEE8FA;border-radius:99px;padding:1px 10px}
+.word .tr{font-size:16px}
+.play{flex:none;width:50px;height:50px;border-radius:50%;border:2px solid var(--ink);background:var(--cream);display:grid;place-items:center;box-shadow:0 3px 0 var(--ink)}
+.play:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.play[disabled]{opacity:.35;cursor:not-allowed;box-shadow:none}
+.play.playing{background:var(--lemon)}
+.word .play{background:var(--tc,var(--cream))}
+.word .ex{font-family:Lora,serif;font-style:italic;font-size:16px;margin-top:5px;line-height:1.4}
+.word .ex b{font-style:italic;background:linear-gradient(transparent 55%,var(--lemon) 55%);padding:0 2px}
+.word .exen{display:block;font-family:Poppins,sans-serif;font-style:normal;font-size:14px;color:var(--muted);margin-top:2px}
+.sent{font-size:22px;font-weight:500;text-align:center;line-height:1.35;margin:12px 0 4px}
+.sit{font-size:19px;font-weight:500;text-align:center;line-height:1.4;margin:10px 0 4px;background:var(--sand);border-radius:14px;padding:12px}
+.word .es{font-size:21px}
+.tip{background:var(--lemon);border:2px dashed var(--ink);border-radius:16px;padding:10px 14px;font-size:15.5px;line-height:1.45;margin:12px 6px 0}
+.tip b.lab{display:inline-block;background:var(--ink);color:var(--lemon);border-radius:99px;padding:1px 9px;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;margin-right:6px}
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+.otherpack{display:inline-flex;align-items:center;gap:8px;margin-top:8px;background:var(--pista);border:2px solid var(--ink);border-radius:12px;padding:6px 14px;font-weight:700;text-decoration:none;box-shadow:0 3px 0 var(--ink)}
+@media(min-width:560px){.cards{grid-template-columns:1fr 1fr}}
+.gcard{text-align:left;border:2.5px solid var(--ink);border-radius:20px;padding:16px;box-shadow:0 5px 0 var(--ink);min-height:110px}
+.gcard h3{margin:0 0 4px;font-size:21px}
+.gcard p{margin:0;font-size:15px}
+.panel{background:#fff;border:2.5px solid var(--ink);border-radius:22px;padding:18px;box-shadow:0 5px 0 var(--ink)}
+.back{border:none;background:none;font-weight:700;padding:8px 0;min-height:44px}
+.gtop{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.gtitle{margin:0;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);background:#fff;border:2px solid #E6DCC8;border-radius:99px;padding:3px 12px;text-align:right}
+main{min-height:100vh}
+body.playing nav{display:none}
+body:not(.home) .cover,body:not(.home) #choose,body.home nav,body.home main{display:none}
+#choose{padding-top:22px;padding-bottom:30px}
+.ctitle{margin:0 0 14px;font-size:26px;line-height:1.15;letter-spacing:-.3px}
+.ctitle .tr-en{display:block;font-family:Lora,serif;font-style:italic;font-weight:400;font-size:17px;letter-spacing:0}
+.choices{display:grid;gap:12px}
+.choice{position:relative;display:grid;text-align:left;border:2.5px solid var(--ink);border-radius:20px;padding:14px 56px 14px 18px;box-shadow:0 5px 0 var(--ink)}
+.choice:active{transform:translateY(3px);box-shadow:0 2px 0 var(--ink)}
+.choice b{font-size:24px;line-height:1.1}
+.choice i{font-family:Lora,serif;font-size:16px}
+.choice span{font-size:14.5px;margin-top:4px}
+.choice em{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-style:normal;font-weight:700;font-size:26px}
+nav .homebtn{flex:0 0 52px;display:grid;place-items:center;padding:0}
+body.playing main{padding-top:10px}
+.bar{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:12px;font-size:15px}
+.prog{height:10px;border:2px solid var(--ink);border-radius:99px;overflow:hidden;margin-bottom:14px}
+.prog i{display:block;height:100%;background:var(--pista)}
+.big{font-size:clamp(30px,8vw,42px);font-weight:700;text-align:center;line-height:1.15;margin:10px 0}
+.center{text-align:center}
+.opts{display:grid;gap:10px;margin-top:14px}
+.opt{min-height:56px;border:2px solid var(--ink);border-radius:14px;background:var(--cream);font-size:18px;font-weight:500;padding:8px 12px;text-align:left}
+.opt.right{background:var(--pista)}
+.opt.wrong{background:#F7C9C4}
+.btn{min-height:50px;border:2px solid var(--ink);border-radius:14px;background:var(--lemon);font-weight:700;font-size:17px;padding:8px 18px;box-shadow:0 3px 0 var(--ink)}
+.btn.alt{background:#fff}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.flash{min-height:230px;border:2.5px solid var(--ink);border-radius:22px;background:var(--sky);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;width:100%;box-shadow:0 5px 0 var(--ink)}
+.flash.back-side{background:var(--lemon)}
+.flash .hint{font-size:14px;color:var(--muted);margin-top:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{min-height:72px;border:2px solid var(--ink);border-radius:14px;background:var(--cream);font-weight:700;font-size:16px;padding:6px 8px;line-height:1.2}
+.tile.es{background:var(--sky)}
+.tile.sel{outline:4px solid var(--ink);outline-offset:-2px;background:var(--lemon)}
+.tile.done{visibility:hidden}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pcol{display:flex;flex-direction:column;gap:10px}
+.phead{text-align:center;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.feedback{min-height:28px;font-weight:700;text-align:center;margin-top:10px}
+.feedback.ok{color:var(--ok)}.feedback.no{color:var(--bad)}
+label.lbl{display:block;font-weight:700;margin:12px 0 6px}
+input.ans{width:100%;min-height:54px;border:2px solid var(--ink);border-radius:14px;padding:8px 14px;font:inherit;font-size:20px;background:var(--cream)}
+.slots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;min-height:58px;border-bottom:3px dashed var(--ink);padding-bottom:8px}
+.letter{width:48px;height:52px;border:2px solid var(--ink);border-radius:12px;background:var(--lilac);font-weight:700;font-size:22px}
+.letter.used{visibility:hidden}
+.slot{width:40px;height:50px;display:grid;place-items:center;font-weight:700;font-size:24px}
+.end{font-size:20px;text-align:center}
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .35s}
+@media(prefers-reduced-motion:reduce){.shake{animation:none}}
+footer{text-align:center;font-size:14px;color:var(--muted);padding:20px 0 40px;border-top:2px dashed #E6DCC8;line-height:1.8}
+footer b{color:var(--ink)}
+.flinks{display:inline-flex;gap:10px;margin:6px 0}
+.flinks a{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:4px 14px;font-weight:700;text-decoration:none;color:var(--ink);box-shadow:0 3px 0 var(--ink);line-height:1.5}
+</style>
+</head>
+<body class="home">
+<header class="cover">
+  <div class="wrap coverin">
+    <span class="badge">FREE GUIDE · B1-B2</span>
+    <svg class="sun" aria-hidden="true" viewBox="0 0 200 160"><circle cx="100" cy="80" fill="#F6F0A4" r="34" stroke="#2B2440" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/><path d="M100 18v16M100 126v16M38 80h16M146 80h16M56 36l11 11M133 113l11 11M56 124l11-11M133 47l11-11" stroke="#2B2440" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/></svg>
+    <h1>Speak Like<br>a <span class="hl">Local</span><br>in Spain</h1>
+    <p class="sub">¡Habla como un español!</p>
+    <ul class="feats"><li style="--hc:#FFFCF5">50 real expressions</li><li style="--hc:#CDE9F8">Examples from real life</li><li style="--hc:#F6F0A4">Fun exercises</li></ul>
+    <div class="art">
+      <svg aria-hidden="true" viewBox="0 0 210 170"><path d="M18 20h110a14 14 0 0 1 14 14v38a14 14 0 0 1-14 14H64l-24 20V86H18A14 14 0 0 1 4 72V34a14 14 0 0 1 14-14z" fill="#FFFCF5" stroke="#2B2440" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/><text fill="#2B2440" font-family="Poppins" font-size="21" font-weight="700" text-anchor="middle" x="73" y="61">¡Qué guay!</text><path d="M96 92h96a12 12 0 0 1 12 12v32a12 12 0 0 1-12 12h-12v18l-20-18H96a12 12 0 0 1-12-12v-32a12 12 0 0 1 12-12z" fill="#F6F0A4" stroke="#2B2440" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/><text fill="#2B2440" font-family="Poppins" font-size="24" font-weight="700" text-anchor="middle" x="144" y="128">¡Mola!</text></svg>
+      <svg class="fan" aria-hidden="true" viewBox="0 0 200 160"><path d="M100 150L22 66a110 110 0 0 1 156 0z" fill="#F6F0A4" stroke="#2B2440" stroke-linejoin="round" stroke-width="4"/><path d="M100 150L58 36M100 150V26M100 150l42-114" fill="none" stroke="#2B2440" stroke-linecap="round" stroke-width="4"/><path d="M22 66a110 110 0 0 1 36-30L100 150z" fill="#C9B8EC" stroke="#2B2440" stroke-linejoin="round" stroke-width="4"/><path d="M142 36a110 110 0 0 1 36 30L100 150z" fill="#CDE9F8" stroke="#2B2440" stroke-linejoin="round" stroke-width="4"/><circle cx="100" cy="150" fill="#2B2440" r="7"/></svg>
+    </div>
+    <a class="handle" href="https://www.instagram.com/spanish_with_khatereh/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>@Spanish_with_Khatereh</span><span class="ext" aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<!-- INICIO: elegir sección -->
+<section id="choose" class="wrap" aria-labelledby="chooseTitle">
+  <h2 id="chooseTitle" class="ctitle">¿Por dónde empezamos?<span class="tr-en">Where do you want to start?</span></h2>
+  <div class="choices">
+    <button type="button" class="choice" style="background:var(--lilac)" data-go="vocab"><b>Vocabulario</b><i>Vocabulary</i><span>50 expressions with my voice and real examples</span><em aria-hidden="true">→</em></button>
+    <button type="button" class="choice" style="background:var(--sky)" data-go="games"><b>Juegos</b><i>Games</i><span>Flashcards, quiz, pairs and listening</span><em aria-hidden="true">→</em></button>
+    <button type="button" class="choice" style="background:var(--lemon)" data-go="exercises"><b>Ejercicios</b><i>Exercises</i><span>Context, real situations, write and spell</span><em aria-hidden="true">→</em></button>
+  </div>
+</section>
+
+<nav aria-label="Secciones"><div class="wrap">
+  <button type="button" class="homebtn" aria-label="Inicio / Home"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></button>
+  <button type="button" data-tab="vocab" aria-current="true">Vocabulario<span class="tr-en">Vocabulary</span></button>
+  <button type="button" data-tab="games" aria-current="false">Juegos<span class="tr-en">Games</span></button>
+  <button type="button" data-tab="exercises" aria-current="false">Ejercicios<span class="tr-en">Exercises</span></button>
+</div></nav>
+
+<main class="wrap">
+  <!-- VOCABULARIO -->
+  <section id="vocab">
+    <div class="intro">
+      <p><b>Tap ▶ to hear how I say each expression.</b> The examples show how Spaniards really use them.</p>
+      <a class="pdf" id="pdfLink" href="guia.pdf" download>Download the PDF guide</a>
+      <a class="otherpack" href="../">Beginner? Try my A1-A2 travel pack →</a>
+    </div>
+    <div class="chips" id="vocabChips" role="group" aria-label="Topics"></div>
+    <div id="vocabList"></div>
+  </section>
+
+  <!-- JUEGOS -->
+  <section id="games" class="hidden">
+    <div id="gameMenu">
+      <div class="chips" id="gameChips" role="group" aria-label="Topics"></div>
+      <div class="cards">
+        <button type="button" class="gcard" style="background:var(--sky)" data-game="flash"><h3>Flashcards</h3><p>See the word, guess, flip the card.</p></button>
+        <button type="button" class="gcard" style="background:var(--lilac)" data-game="quiz"><h3>Quiz</h3><p>10 questions. Pick what it really means.</p></button>
+        <button type="button" class="gcard" style="background:var(--pista)" data-game="pairs"><h3>Parejas</h3><p>Match Spanish and English as fast as you can.</p></button>
+        <button type="button" class="gcard" style="background:var(--lemon)" data-game="listen"><h3>Escucha</h3><p>Listen to my voice and choose the word.</p></button>
+      </div>
+    </div>
+    <div id="gameArea" class="hidden"></div>
+  </section>
+
+  <!-- EJERCICIOS -->
+  <section id="exercises" class="hidden">
+    <div id="exMenu">
+      <div class="chips" id="exChips" role="group" aria-label="Topics"></div>
+      <div class="cards">
+        <button type="button" class="gcard" style="background:var(--pista)" data-ex="context"><h3>Frases en contexto</h3><p>Read the sentence and fill the gap.</p></button>
+        <button type="button" class="gcard" style="background:#FFCEFB" data-ex="situation"><h3>¿Qué dirías?</h3><p>Real situations. Pick what a Spaniard would say.</p></button>
+        <button type="button" class="gcard" style="background:var(--sand)" data-ex="write"><h3>Escribe en español</h3><p>Read the meaning, write the expression.</p></button>
+        <button type="button" class="gcard" style="background:var(--sky)" data-ex="scramble"><h3>Ordena las letras</h3><p>Put the letters in the right order.</p></button>
+        <button type="button" class="gcard" style="background:var(--lilac)" data-ex="reverse"><h3>¿Cómo se dice?</h3><p>Read the meaning, pick the expression.</p></button>
+        <button type="button" class="gcard" style="background:var(--lemon)" data-ex="tips"><h3>Spain tips</h3><p>True or false? Test what you know about these expressions.</p></button>
+      </div>
+    </div>
+    <div id="exArea" class="hidden"></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  Made with love by <b>@Spanish_with_Khatereh</b><br>
+  <span class="flinks"><a href="https://www.instagram.com/spanish_with_khatereh/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@spanish_with_khatereh" target="_blank" rel="noopener">TikTok ↗</a></span><br>
+  Please don’t repost without credit.
+</footer>
+
+<script>
+const TOPICS = [{"n": "01", "es": "Reaccionar y opinar", "en": "Reacting and giving your opinion", "tip": "Mola works like gustar: me mola, te mola, ¿os mola? Use it with friends, but maybe not in a job interview.", "words": [["¡Qué guay!", "", "How cool! / Awesome!", "01-que-guay", "—Mañana vamos a la playa. —{¡Qué guay!}", "—Tomorrow we're going to the beach. —How cool!"], ["Mola", "", "It's cool / I like it (works like gustar)", "02-mola", "Este barrio {mola} mucho.", "This neighborhood is really cool."], ["Flipar", "", "to be amazed, blown away", "03-flipar", "{Flipé} con las vistas de Granada.", "I was blown away by the views in Granada."], ["¡Qué fuerte!", "", "No way! / That's crazy!", "04-que-fuerte", "—Ana y Luis lo han dejado. —{¡Qué fuerte!}", "—Ana and Luis broke up. —No way!"], ["Ni de broma", "", "No way / Not a chance", "05-ni-de-broma", "¿Correr una maratón? {Ni de broma}.", "Run a marathon? Not a chance."], ["Me da igual", "", "I don't mind / I don't care", "06-me-da-igual", "¿Pizza o tapas? {Me da igual}, elige tú.", "Pizza or tapas? I don't mind, you choose."], ["¡Qué rollo!", "", "What a drag! / How boring!", "07-que-rollo", "Tengo que trabajar el sábado. {¡Qué rollo!}", "I have to work on Saturday. What a drag!"], ["Estar de lujo", "", "to be amazing, really great", "08-estar-de-lujo", "La paella {está de lujo}.", "The paella is amazing."]]}, {"n": "02", "es": "Hablar de la gente", "en": "Talking about people", "tip": "Spanish friends call each other tío and tía all the time. It doesn't mean they're family!", "words": [["Tío / tía", "", "dude, man / girl (between friends)", "09-tio-tia", "{Tío}, ¿has visto el partido?", "Dude, did you see the game?"], ["Ser un crack", "", "to be a star, really good at something", "10-ser-un-crack", "Mi profe de español {es una crack}.", "My Spanish teacher is a star."], ["Ser majo / maja", "", "to be nice, friendly", "11-ser-majo-maja", "Tus amigos {son muy majos}.", "Your friends are really nice."], ["Ser un pesado / una pesada", "", "to be annoying, a pain", "12-ser-un-pesado-una-pesada", "No {seas pesado}, ya te he dicho que no.", "Don't be a pain, I already said no."], ["Tener mala leche", "", "to be bad-tempered, mean", "13-tener-mala-leche", "Mi vecino {tiene muy mala leche}.", "My neighbor is really bad-tempered."], ["Estar como una cabra", "", "to be crazy, a bit nuts", "14-estar-como-una-cabra", "Mi abuela hace paracaidismo. {Está como una cabra}.", "My grandma goes skydiving. She's totally nuts."], ["Tener mucha cara", "", "to have a lot of nerve, be cheeky", "15-tener-mucha-cara", "Se ha colado en la fila. {¡Tiene mucha cara!}", "He cut in line. He's got some nerve!"]]}, {"n": "03", "es": "Cómo te sientes", "en": "How you feel", "tip": "Narices means noses. When Spaniards are fed up, they are fed up “up to the noses”.", "words": [["Estar hasta las narices", "", "to be fed up", "16-estar-hasta-las-narices", "{Estoy hasta las narices} del ruido de la obra.", "I'm fed up with the construction noise."], ["Buen rollo", "", "good vibes", "17-buen-rollo", "En esta oficina hay muy {buen rollo}.", "There are really good vibes in this office."], ["Estar hecho polvo", "", "to be exhausted, wiped out", "18-estar-hecho-polvo", "Después del viaje {estoy hecha polvo}.", "After the trip I'm wiped out."], ["Estar de bajón", "", "to feel down", "19-estar-de-bajon", "Hoy {estoy de bajón}, no sé por qué.", "I'm feeling down today, I don't know why."], ["Estar en las nubes", "", "to be daydreaming, distracted", "20-estar-en-las-nubes", "Perdona, ¿qué has dicho? {Estaba en las nubes}.", "Sorry, what did you say? I was daydreaming."], ["Estar mosqueado / mosqueada", "", "to be annoyed, upset with someone", "21-estar-mosqueado-mosqueada", "Marta {está mosqueada} conmigo porque llegué tarde.", "Marta is annoyed with me because I was late."], ["Estar flipando", "", "to be in total disbelief", "22-estar-flipando", "¿Diez euros por un café? {¡Estoy flipando!}", "Ten euros for a coffee? I can't believe it!"]]}, {"n": "04", "es": "Planes y quedar", "en": "Making plans", "tip": "Una caña is a small draft beer. Going de cañas is about friends and tapas, not about drinking a lot.", "words": [["Quedar", "", "to meet up (with friends)", "23-quedar", "¿{Quedamos} a las ocho en la plaza?", "Shall we meet at eight in the square?"], ["¿Te apuntas?", "", "Are you in? / Want to join?", "24-te-apuntas", "Vamos al cine esta noche. {¿Te apuntas?}", "We're going to the movies tonight. Are you in?"], ["Ir de cañas", "", "to go out for a few beers", "25-ir-de-canas", "Los viernes {vamos de cañas} con los compañeros.", "On Fridays we go out for beers with coworkers."], ["Salir de fiesta", "", "to go out partying", "26-salir-de-fiesta", "En Madrid la gente {sale de fiesta} hasta las seis.", "In Madrid people go out partying until six."], ["Pasarlo bomba", "", "to have a blast", "27-pasarlo-bomba", "En la boda {nos lo pasamos bomba}.", "We had a blast at the wedding."], ["Hacer puente", "", "to take a long weekend (an extra day off)", "28-hacer-puente", "El jueves es fiesta y el viernes {hago puente}.", "Thursday is a holiday and I'm taking Friday off too."], ["Hacer un bote", "", "to pool money, everyone chips in", "29-hacer-un-bote", "Para el regalo de Lucía {hacemos un bote}.", "Let's all chip in for Lucía's present."]]}, {"n": "05", "es": "Dinero y trabajo", "en": "Money and work", "tip": "Dos velas means two candles: the old picture of someone with so little money that candles are all they have.", "words": [["La pasta", "", "money, cash", "30-la-pasta", "Este piso cuesta mucha {pasta}.", "This apartment costs a lot of money."], ["Estar a dos velas", "", "to be broke", "31-estar-a-dos-velas", "Hasta que cobre, {estoy a dos velas}.", "Until I get paid, I'm broke."], ["Costar un ojo de la cara", "", "to cost an arm and a leg", "32-costar-un-ojo-de-la-cara", "Las entradas del concierto {cuestan un ojo de la cara}.", "The concert tickets cost an arm and a leg."], ["Ser un chollo", "", "to be a bargain, a steal", "33-ser-un-chollo", "Un vuelo a Mallorca por 30 euros {es un chollo}.", "A flight to Mallorca for 30 euros is a steal."], ["Estar tirado", "", "to be dirt cheap / super easy", "34-estar-tirado", "El examen {estaba tirado}.", "The exam was super easy."], ["Currar", "", "to work", "35-currar", "Mañana no puedo, {curro} hasta las nueve.", "I can't tomorrow, I'm working until nine."], ["Tirar la casa por la ventana", "", "to splash out, spare no expense", "36-tirar-la-casa-por-la-ventana", "Para su cumpleaños {tiraron la casa por la ventana}.", "They spared no expense for her birthday."]]}, {"n": "06", "es": "Muletillas del día a día", "en": "Everyday fillers", "tip": "Spaniards use o sea, en plan and pues nada all the time. Add one or two and you'll sound much more natural.", "words": [["¡Anda!", "", "Oh! / Wow! (surprise)", "37-anda", "{¡Anda!} ¡Tú por aquí!", "Oh! Fancy seeing you here!"], ["Pues nada", "", "Well, anyway / Oh well", "38-pues-nada", "{Pues nada}, me voy ya. ¡Hasta mañana!", "Well, anyway, I'm off. See you tomorrow!"], ["O sea", "", "I mean / So", "39-o-sea", "No me gusta el frío, {o sea}, en invierno no salgo.", "I don't like the cold, I mean, I don't go out in winter."], ["En plan", "", "like (filler) / kind of", "40-en-plan", "Era un restaurante {en plan} muy moderno.", "It was a restaurant, like, super modern."], ["¡Qué va!", "", "Not at all! / No way!", "41-que-va", "—¿Estás cansado? —{¡Qué va!}", "—Are you tired? —Not at all!"], ["Ya ves", "", "I know, right? / Tell me about it", "42-ya-ves", "—Hace un calor horrible. —{Ya ves}.", "—It's horribly hot. —Tell me about it."], ["Vaya tela", "", "Unbelievable / What a mess", "43-vaya-tela", "Tres horas de retraso. {Vaya tela}.", "A three-hour delay. Unbelievable."]]}, {"n": "07", "es": "Expresiones con imagen", "en": "Picture idioms", "tip": "El quinto pino is the fifth pine tree. Legend says that on an old road out of Madrid, the fifth pine was the one farthest from town.", "words": [["Ser pan comido", "", "to be a piece of cake", "44-ser-pan-comido", "Este ejercicio {es pan comido}.", "This exercise is a piece of cake."], ["Estar en el quinto pino", "", "to be in the middle of nowhere", "45-estar-en-el-quinto-pino", "Mi hotel {está en el quinto pino}.", "My hotel is in the middle of nowhere."], ["Dar la lata", "", "to bug, pester someone", "46-dar-la-lata", "Mi hermano pequeño me {da la lata} todo el día.", "My little brother bugs me all day."], ["Meter la pata", "", "to put your foot in it, mess up", "47-meter-la-pata", "{Metí la pata}: le conté lo de la fiesta sorpresa.", "I put my foot in it: I told her about the surprise party."], ["Ponerse las pilas", "", "to get your act together", "48-ponerse-las-pilas", "Tengo examen el lunes, {me tengo que poner las pilas}.", "I have an exam on Monday, I need to get my act together."], ["Tomar el pelo", "", "to pull someone's leg", "49-tomar-el-pelo", "¿Que te ha tocado la lotería? ¿Me estás {tomando el pelo}?", "You won the lottery? Are you pulling my leg?"], ["No pegar ojo", "", "not to sleep a wink", "50-no-pegar-ojo", "Con el calor {no pegué ojo}.", "With the heat I didn't sleep a wink."]]}];
+const TIPS = [{"q": "«Mola» works like «gustar»: «me mola», «te mola».", "a": true}, {"q": "«Tío» always means your uncle.", "a": false}, {"q": "«Estar a dos velas» means you're feeling romantic.", "a": false}, {"q": "«Hacer puente» means taking an extra day off between a holiday and the weekend.", "a": true}, {"q": "«Ser un chollo» means something is very expensive.", "a": false}, {"q": "«Meter la pata» means to make a mistake.", "a": true}, {"q": "«Estar en las nubes» means you're very happy.", "a": false}, {"q": "«¿Te apuntas?» is a way to invite someone to join a plan.", "a": true}, {"q": "«Estar hecho polvo» means you're very tired.", "a": true}, {"q": "«Tomar el pelo» means to cut someone's hair.", "a": false}];
+const SITUATIONS = [{"q": "A friend invites you to a concert tonight and you'd love to go.", "a": "¡Qué guay! ¿A qué hora quedamos?", "w": ["¡Qué rollo! ¿A qué hora quedamos?", "Me da igual el concierto.", "Estoy a dos velas, ¡vamos!"]}, {"q": "A friend tells you: «Laura se casa con su jefe».", "a": "¡Qué fuerte!", "w": ["¡Qué va!", "Pues nada.", "Es pan comido."]}, {"q": "Someone asks if you want to run a marathon tomorrow. You definitely don't.", "a": "Ni de broma.", "w": ["Me mola mucho.", "¡Qué guay!", "Ya ves."]}, {"q": "Your friend asks if you prefer Italian or Mexican food. You don't mind.", "a": "Me da igual, elige tú.", "w": ["Ni de broma, elige tú.", "Vaya tela, elige tú.", "Me estás tomando el pelo."]}, {"q": "You've just arrived after a 12-hour journey and a friend wants to go out.", "a": "Hoy no, estoy hecho polvo.", "w": ["Hoy no, estoy de lujo.", "Hoy no, es un chollo.", "Hoy no, me mola."]}, {"q": "A friend says it's boiling hot today. You totally agree.", "a": "Ya ves.", "w": ["¡Qué va!", "¿Te apuntas?", "Ni de broma."]}, {"q": "You find a leather jacket for 15 euros.", "a": "¡Es un chollo!", "w": ["¡Cuesta un ojo de la cara!", "¡Estoy a dos velas!", "¡Qué rollo!"]}, {"q": "You accidentally told your friend about her surprise party.", "a": "Lo siento, he metido la pata.", "w": ["Lo siento, he hecho puente.", "Lo siento, me he puesto las pilas.", "Lo siento, te he tomado el pelo."]}, {"q": "Your group wants everyone to put money together for a dinner.", "a": "Hacemos un bote, ¿no?", "w": ["Hacemos puente, ¿no?", "Damos la lata, ¿no?", "Metemos la pata, ¿no?"]}, {"q": "You feel sad today and a friend asks what's wrong.", "a": "Nada, estoy un poco de bajón.", "w": ["Nada, estoy de lujo.", "Nada, es pan comido.", "Nada, tengo mucha cara."]}, {"q": "A friend says he won a million euros, but he can't stop smiling.", "a": "¿Me estás tomando el pelo?", "w": ["¿Me estás dando la lata?", "¿Te apuntas?", "¿Estás de bajón?"]}, {"q": "Your friend is nervous about a very easy exam.", "a": "Tranquilo, es pan comido.", "w": ["Tranquilo, cuesta un ojo de la cara.", "Tranquilo, estás en las nubes.", "Tranquilo, es un pesado."]}, {"q": "Your friend's new flat is one hour by bus from the city center.", "a": "¡Está en el quinto pino!", "w": ["¡Está hecho polvo!", "¡Está mosqueado!", "¡Es muy majo!"]}, {"q": "You bump into a friend in the street. You weren't expecting it.", "a": "¡Anda! ¡Tú por aquí!", "w": ["¡Qué rollo! ¡Tú por aquí!", "¡Ni de broma! ¡Tú por aquí!", "Me da igual, ¡tú por aquí!"]}, {"q": "A friend has been late three times this week. You're annoyed.", "a": "Estoy un poco mosqueado contigo.", "w": ["Estoy en las nubes contigo.", "Tengo buen rollo contigo.", "Estoy hecho polvo contigo."]}, {"q": "Thursday is a holiday and you're taking Friday off too.", "a": "Este finde hago puente.", "w": ["Este finde hago un bote.", "Este finde doy la lata.", "Este finde meto la pata."]}];
+const AUDIO_DIR = "audio/";
+const EXTS = [".mp3", ".m4a"];
+
+const ALL = [];
+TOPICS.forEach(t => t.words.forEach(w => ALL.push({es:w[0], pr:w[1], en:w[2], file:w[3], ex:w[4], exen:w[5], topic:t.n})));
+const byFile = Object.fromEntries(ALL.map(w => [w.file, w]));
+
+/* ---------- audio ---------- */
+const audioSrc = {};          // file -> working url or null
+let current = null;
+function probe(file){
+  if (file in audioSrc) return Promise.resolve(audioSrc[file]);
+  return new Promise(res => {
+    let i = 0;
+    const tryNext = () => {
+      if (i >= EXTS.length){ audioSrc[file] = null; return res(null); }
+      const url = AUDIO_DIR + file + EXTS[i++];
+      const a = new Audio(); a.preload = "metadata";
+      a.addEventListener("loadedmetadata", () => { audioSrc[file] = url; res(url); }, {once:true});
+      a.addEventListener("error", tryNext, {once:true});
+      a.src = url;
+    };
+    tryNext();
+  });
+}
+function play(file, btn){
+  const url = audioSrc[file]; if (!url) return;
+  if (current){ current.pause(); document.querySelectorAll(".play.playing").forEach(b => b.classList.remove("playing")); }
+  current = new Audio(url);
+  if (btn){ btn.classList.add("playing"); current.addEventListener("ended", () => btn.classList.remove("playing")); }
+  current.play().catch(() => btn && btn.classList.remove("playing"));
+}
+const PLAY_SVG = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="#2B2440"/></svg>';
+function playBtn(w){
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "play"; b.innerHTML = PLAY_SVG; b.disabled = true;
+  b.setAttribute("aria-label", "Listen: " + w.es);
+  b.title = "Audio coming soon";
+  probe(w.file).then(url => { if (url){ b.disabled = false; b.title = "Listen"; } });
+  b.addEventListener("click", () => play(w.file, b));
+  return b;
+}
+
+/* ---------- helpers ---------- */
+/* ejemplo: la parte entre {llaves} es la expresión y se marca en negrita */
+function exHTML(box, ex){ ex.split(/(\{[^}]*\})/).forEach(part => { if (!part) return; if (part[0] === "{") box.appendChild(el("b", null, part.slice(1, -1))); else box.appendChild(document.createTextNode(part)); }); }
+const plain = ex => ex.replace(/[{}]/g, "");
+const $ = s => document.querySelector(s);
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[¿?¡!.,…]/g, "").replace(/\s+/g, " ").trim();
+const stripArt = s => s.replace(/^(el|la|los|las|un|una) /, "");
+/* para juegos: palabra sin artículo determinado (La maleta → Maleta · the suitcase → suitcase).
+   Los indeterminados se quedan: Un café con leche, Una caña, a small draft beer. */
+const bareEs = es => { const t = es.split(" / ").map(v => v.replace(/^(el|la|los|las) /i, "")).join(" / "); return t.charAt(0).toUpperCase() + t.slice(1); };
+const bareEn = en => en.split(" / ").map(v => v.replace(/^the /i, "")).join(" / ");
+
+let filter = "all";
+const pool = () => filter === "all" ? ALL : ALL.filter(w => w.topic === filter);
+/* reparto sin repetir: cada juego recorre todas las palabras antes de volver a usar una.
+   Se guarda en el navegador para que la siguiente visita siga por donde iba. */
+const DECKS = (() => { try { return JSON.parse(localStorage.getItem("decks") || "{}"); } catch(e){ return {}; } })();
+function deal(game, list, n, id = x => x.file){
+  const key = game + ":" + filter, ids = list.map(id), byId = new Map(list.map(x => [id(x), x]));
+  let q = (DECKS[key] || []).filter(k => byId.has(k)), out = [];
+  while (out.length < Math.min(n, list.length)){
+    if (!q.length){ const used = new Set(out.map(id)); q = shuffle(ids.filter(k => !used.has(k))); if (!q.length) break; }
+    out.push(byId.get(q.shift()));
+  }
+  DECKS[key] = q; try { localStorage.setItem("decks", JSON.stringify(DECKS)); } catch(e){}
+  return out;
+}
+
+function buildChips(box, onChange){
+  box.innerHTML = "";
+  const mk = (id, label) => {
+    const c = el("button", "chip", label); c.type = "button";
+    c.setAttribute("aria-pressed", String(id === filter));
+    c.addEventListener("click", () => { filter = id; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.id === filter))); onChange && onChange(); });
+    c.dataset.id = id; box.appendChild(c);
+  };
+  mk("all", "All topics");
+  TOPICS.forEach(t => mk(t.n, t.n + " · " + t.es));
+}
+
+/* ---------- inicio y tabs ----------
+   La portada es la página de inicio: solo se ve la portada y los tres botones.
+   Al elegir una sección se oculta la portada y aparecen los tabs (con 🏠 para volver).
+   El botón "atrás" del móvil también vuelve al inicio. */
+const SECTIONS = ["vocab", "games", "exercises"];
+function show(id){
+  const home = !SECTIONS.includes(id);
+  closeGame(); closeEx();
+  document.body.classList.toggle("home", home);
+  document.querySelectorAll("nav button[data-tab]").forEach(x => x.setAttribute("aria-current", String(x.dataset.tab === id)));
+  SECTIONS.forEach(s => $("#" + s).classList.toggle("hidden", s !== id));
+  window.scrollTo({top: 0, behavior: "instant"});
+}
+function go(id){
+  const hash = SECTIONS.includes(id) ? "#" + id : " ";
+  if (location.hash !== hash.trim()) history.pushState(null, "", hash === " " ? location.pathname + location.search : hash);
+  show(id);
+}
+document.querySelectorAll("nav button[data-tab]").forEach(b => b.addEventListener("click", () => go(b.dataset.tab)));
+document.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => go(b.dataset.go)));
+$(".homebtn").addEventListener("click", () => go("home"));
+window.addEventListener("popstate", () => show(location.hash.slice(1)));
+
+/* ---------- vocabulario ---------- */
+const STYLE = {"01": {"bg": "#C9B8EC", "svg": "<svg aria-hidden=\"true\" viewBox=\"0 0 200 160\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 22h104a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12H66l-22 18V86H20A12 12 0 0 1 8 74V34a12 12 0 0 1 12-12z\" fill=\"#F6F0A4\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><text fill=\"#2B2440\" font-family=\"Poppins\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" x=\"72\" y=\"66\">¡Mola!</text><path d=\"M150 96l6 14 15 2-11 10 3 15-13-8-13 8 3-15-11-10 15-2z\" fill=\"#FFFCF5\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/></svg>", "dots": ["#CDE9F8", "#CFE9AE", "#F6F0A4", "#F3E9D8", "#CDE9F8", "#CFE9AE", "#F6F0A4", "#F3E9D8"]}, "02": {"bg": "#CDE9F8", "svg": "<svg aria-hidden=\"true\" viewBox=\"0 0 200 160\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"66\" cy=\"78\" r=\"38\" fill=\"#F6F0A4\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><circle cx=\"138\" cy=\"86\" r=\"34\" fill=\"#FFFCF5\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><circle cx=\"54\" cy=\"70\" r=\"4\" fill=\"#2B2440\"/><circle cx=\"78\" cy=\"70\" r=\"4\" fill=\"#2B2440\"/><path d=\"M50 88c10 10 22 10 32 0\" fill=\"none\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><circle cx=\"128\" cy=\"80\" r=\"4\" fill=\"#2B2440\"/><circle cx=\"148\" cy=\"80\" r=\"4\" fill=\"#2B2440\"/><path d=\"M126 98c8 6 16 6 24 0\" fill=\"none\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M30 132h140\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/></svg>", "dots": ["#CFE9AE", "#F6F0A4", "#F3E9D8", "#C9B8EC", "#CFE9AE", "#F6F0A4", "#F3E9D8"]}, "03": {"bg": "#CFE9AE", "svg": "<svg aria-hidden=\"true\" viewBox=\"0 0 200 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"48\" width=\"126\" height=\"66\" rx=\"14\" fill=\"#FFFCF5\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><rect x=\"156\" y=\"68\" width=\"14\" height=\"26\" rx=\"4\" fill=\"#2B2440\"/><rect x=\"42\" y=\"60\" width=\"26\" height=\"42\" rx=\"6\" fill=\"#F7C9C4\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M110 22l-14 22h16l-12 20\" fill=\"none\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/></svg>", "dots": ["#CDE9F8", "#F6F0A4", "#F3E9D8", "#C9B8EC", "#CDE9F8", "#F6F0A4", "#F3E9D8"]}, "04": {"bg": "#F6F0A4", "svg": "<svg aria-hidden=\"true\" viewBox=\"0 0 200 160\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"rotate(-12 70 90)\"><path d=\"M46 40h52l-6 96H52z\" fill=\"#F6F0A4\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M46 40c6-12 46-12 52 0\" fill=\"#FFFCF5\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/></g><g transform=\"rotate(12 130 90)\"><path d=\"M104 40h52l-6 96h-40z\" fill=\"#F6F0A4\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M104 40c6-12 46-12 52 0\" fill=\"#FFFCF5\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/></g><path d=\"M92 18l8-10M102 22l12-6M84 20l-4-12\" fill=\"none\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/></svg>", "dots": ["#CDE9F8", "#CFE9AE", "#F3E9D8", "#C9B8EC", "#CDE9F8", "#CFE9AE", "#F3E9D8"]}, "05": {"bg": "#F3E9D8", "svg": "<svg aria-hidden=\"true\" viewBox=\"0 0 200 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"56\" y=\"62\" width=\"30\" height=\"76\" rx=\"6\" fill=\"#FFFCF5\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><rect x=\"114\" y=\"62\" width=\"30\" height=\"76\" rx=\"6\" fill=\"#FFFCF5\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M71 62v-10M129 62v-10\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M71 50c-10-12 0-24 0-30 0 6 10 18 0 30z\" fill=\"#F6F0A4\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M129 50c-10-12 0-24 0-30 0 6 10 18 0 30z\" fill=\"#F6F0A4\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M30 140h140\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/></svg>", "dots": ["#CDE9F8", "#CFE9AE", "#F6F0A4", "#C9B8EC", "#CDE9F8", "#CFE9AE", "#F6F0A4"]}, "06": {"bg": "#C9B8EC", "svg": "<svg aria-hidden=\"true\" viewBox=\"0 0 200 160\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M30 26h120a14 14 0 0 1 14 14v46a14 14 0 0 1-14 14h-56l-26 22V100H30a14 14 0 0 1-14-14V40a14 14 0 0 1 14-14z\" fill=\"#FFFCF5\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><text fill=\"#2B2440\" font-family=\"Poppins\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" x=\"90\" y=\"72\">o sea…</text></svg>", "dots": ["#CDE9F8", "#CFE9AE", "#F6F0A4", "#F3E9D8", "#CDE9F8", "#CFE9AE", "#F6F0A4"]}, "07": {"bg": "#CFE9AE", "svg": "<svg aria-hidden=\"true\" viewBox=\"0 0 200 160\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M100 16l-36 50h18l-30 40h96l-30-40h18z\" fill=\"#7CC46A\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><rect x=\"90\" y=\"106\" width=\"20\" height=\"30\" fill=\"#E9B66B\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><path d=\"M30 140h140\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><circle cx=\"158\" cy=\"38\" r=\"18\" fill=\"#F6F0A4\" stroke=\"#2B2440\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\"/><text fill=\"#2B2440\" font-family=\"Poppins\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" x=\"158\" y=\"45\">5</text></svg>", "dots": ["#CDE9F8", "#F6F0A4", "#F3E9D8", "#C9B8EC", "#CDE9F8", "#F6F0A4", "#F3E9D8"]}};
+function renderVocab(){
+  const list = $("#vocabList"); list.innerHTML = "";
+  TOPICS.forEach((t, i) => {
+    if (filter !== "all" && filter !== t.n) return;
+    const s = el("div", "topic");
+    const st = STYLE[t.n];
+    const h = el("div", "thead"); h.style.background = st.bg;
+    const ht = el("div"); ht.appendChild(el("span", "num", t.n)); ht.appendChild(el("h2", null, t.es)); ht.appendChild(el("div", "en", t.en));
+    h.appendChild(ht); h.insertAdjacentHTML("beforeend", st.svg);
+    s.appendChild(h);
+    t.words.forEach((r, k) => {
+      const w = byFile[r[3]];
+      const row = el("div", "word");
+      const dot = el("span", "dot"); dot.style.background = st.dots[k] || st.bg; row.appendChild(dot);
+      const tx = el("div", "txt");
+      tx.appendChild(el("div", "es", w.es));
+      const meta = el("div", "meta"); meta.appendChild(el("span", "tr", w.en)); tx.appendChild(meta);
+      if (w.ex){ const ex = el("div", "ex"); exHTML(ex, w.ex); ex.appendChild(el("span", "exen", w.exen)); tx.appendChild(ex); }
+      const pb = playBtn(w); pb.style.setProperty("--tc", st.bg);
+      row.appendChild(tx); row.appendChild(pb);
+      s.appendChild(row);
+    });
+    if (t.tip){ const tip = el("div", "tip"); const lab = el("b", "lab", "¡Ojo! Spain tip"); tip.appendChild(lab); tip.appendChild(document.createTextNode(t.tip)); s.appendChild(tip); }
+    list.appendChild(s);
+  });
+}
+
+/* ---------- juegos ---------- */
+const area = () => $("#gameArea");
+function openGame(name){
+  $("#gameMenu").classList.add("hidden"); area().classList.remove("hidden");
+  ({flash, quiz, pairs, listen})[name]();
+  playMode(true);
+}
+function closeGame(){ $("#gameMenu").classList.remove("hidden"); area().classList.add("hidden"); area().innerHTML = ""; playMode(false, $("#games")); }
+function shell(container, title, back){
+  container.innerHTML = "";
+  const top = el("div", "gtop");
+  const b = el("button", "back", "← Back"); b.type = "button"; b.addEventListener("click", back);
+  top.appendChild(b); top.appendChild(el("h2", "gtitle", title));
+  container.appendChild(top);
+  const p = el("div", "panel"); container.appendChild(p);
+  return p;
+}
+/* mientras se juega, solo se ve el juego: se ocultan la portada y los tabs.
+   Al volver (Back), reaparecen y se muestra el menú de juegos o ejercicios. */
+function playMode(on, section){
+  document.body.classList.toggle("playing", on);
+  if (on){ window.scrollTo({top: 0, behavior: "instant"}); return; }
+  const y = section.getBoundingClientRect().top + window.scrollY - $("nav").offsetHeight - 8;
+  window.scrollTo({top: Math.max(0, y), behavior: "instant"});
+}
+function progress(p, i, n, score){
+  const bar = el("div", "bar"); bar.appendChild(el("span", null, (i + 1) + " / " + n)); if (score != null) bar.appendChild(el("span", null, "★ " + score));
+  const pr = el("div", "prog"); const fill = el("i"); fill.style.width = (100 * i / n) + "%"; pr.appendChild(fill);
+  p.appendChild(bar); p.appendChild(pr);
+}
+function finish(p, text, again, back){
+  p.appendChild(el("p", "end", text));
+  const r = el("div", "row");
+  const a = el("button", "btn", "Play again"); a.type = "button"; a.addEventListener("click", again);
+  const b = el("button", "btn alt", "Choose another"); b.type = "button"; b.addEventListener("click", back);
+  r.append(a, b); p.appendChild(r);
+}
+const cheer = s => s >= 0.9 ? "¡Perfecto!" : s >= 0.7 ? "¡Muy bien!" : s >= 0.5 ? "¡Bien! Keep practising." : "¡Ánimo! Try again.";
+
+function flash(){
+  const words = shuffle(pool()); let i = 0, flipped = false;
+  const draw = () => {
+    const p = shell(area(), "Flashcards", closeGame);
+    progress(p, i, words.length);
+    const w = words[i];
+    const card = el("button", "flash" + (flipped ? " back-side" : "")); card.type = "button";
+    if (!flipped){ card.appendChild(el("div", "big", bareEs(w.es))); card.appendChild(el("div", "hint", "Tap to see the meaning")); }
+    else { card.appendChild(el("div", "big", bareEn(w.en))); }
+    card.addEventListener("click", () => { flipped = !flipped; draw(); });
+    p.appendChild(card);
+    const r = el("div", "row");
+    const prev = el("button", "btn alt", "←"); prev.type = "button"; prev.setAttribute("aria-label", "Previous"); prev.disabled = i === 0;
+    prev.addEventListener("click", () => { i--; flipped = false; draw(); });
+    const next = el("button", "btn", i === words.length - 1 ? "Start again" : "Next →"); next.type = "button";
+    next.addEventListener("click", () => { i = (i + 1) % words.length; flipped = false; if (i === 0) words.splice(0, words.length, ...shuffle(words)); draw(); });
+    r.append(prev, playBtn(w), next); p.appendChild(r);
+  };
+  draw();
+}
+
+function mcq(container, title, items, back, opts){
+  // items: [{prompt, answer, choices, file, sub}]
+  let i = 0, score = 0;
+  const draw = () => {
+    const p = shell(container, title, back);
+    if (i >= items.length){ finish(p, cheer(score / items.length) + " " + score + " / " + items.length, () => mcq(container, title, opts.make(), back, opts), back); return; }
+    progress(p, i, items.length, score);
+    const it = items[i];
+    if (it.prompt) p.appendChild(el("div", "big", it.prompt));
+    if (it.sent) p.appendChild(el("p", "sent", it.sent));
+    if (it.sit) p.appendChild(el("p", "sit", it.sit));
+    if (it.sub) p.appendChild(el("p", "center", it.sub));
+    if (it.file){ const r = el("div", "row"); const b = playBtn(byFile[it.file]); b.style.width = b.style.height = "72px"; r.appendChild(b); p.appendChild(r); setTimeout(() => play(it.file, b), 150); }
+    const box = el("div", "opts"); const fb = el("div", "feedback");
+    it.choices.forEach(c => {
+      const o = el("button", "opt", c); o.type = "button";
+      o.addEventListener("click", () => {
+        box.querySelectorAll("button").forEach(x => { x.disabled = true; if (x.textContent === it.answer) x.classList.add("right"); });
+        if (c === it.answer){ score++; fb.textContent = it.full ? "¡Correcto! " + it.full : "¡Correcto!"; fb.className = "feedback ok"; }
+        else { o.classList.add("wrong"); fb.textContent = "Not quite. It’s: " + (it.full || it.answer); fb.className = "feedback no"; }
+        const n = el("button", "btn", "Next →"); n.type = "button"; n.addEventListener("click", () => { i++; draw(); });
+        const r = el("div", "row"); r.appendChild(n); p.appendChild(r); n.focus();
+      });
+      box.appendChild(o);
+    });
+    p.append(box, fb);
+  };
+  draw();
+}
+function distractors(w, key, n){
+  const others = shuffle(ALL.filter(x => x !== w && x[key] !== w[key]));
+  // como mucho una opción del mismo tema; el resto, de cualquier tema, para que no salgan siempre las mismas
+  const same = others.filter(x => x.topic === w.topic).slice(0, 1);
+  return shuffle([...same, ...others.filter(x => x.topic !== w.topic)]).filter((x, idx, arr) => arr.findIndex(y => y[key] === x[key]) === idx).slice(0, n).map(x => x[key]);
+}
+function quiz(){
+  const make = () => deal("quiz", pool(), 10).map(w => ({prompt: w.es, answer: w.en, choices: shuffle([w.en, ...distractors(w, "en", 3)])}));
+  mcq(area(), "Quiz", make(), closeGame, {make});
+}
+
+function pairs(){
+  const words = deal("pairs", pool(), 6);
+  // dos columnas: español a la izquierda, inglés a la derecha (cada una en su propio orden)
+  const colEs = shuffle(words.map(w => ({k: w.file, t: bareEs(w.es), es: true})));
+  const colEn = shuffle(words.map(w => ({k: w.file, t: bareEn(w.en), es: false})));
+  const p = shell(area(), "Parejas", closeGame);
+  p.appendChild(el("p", "center", "Tap a Spanish word, then its English meaning."));
+  const g = el("div", "pairs"); const fb = el("div", "feedback");
+  const cEs = el("div", "pcol"), cEn = el("div", "pcol");
+  cEs.appendChild(el("div", "phead", "Español")); cEn.appendChild(el("div", "phead", "English"));
+  let sel = null, left = words.length, misses = 0; const t0 = Date.now();
+  const tap = (b, tl) => {
+    if (!sel){ sel = {b, tl}; b.classList.add("sel"); return; }
+    if (sel.b === b){ b.classList.remove("sel"); sel = null; return; }
+    if (sel.tl.es === tl.es){ sel.b.classList.remove("sel"); sel = {b, tl}; b.classList.add("sel"); return; }
+    if (sel.tl.k === tl.k){
+      [sel.b, b].forEach(x => { x.classList.add("done"); x.disabled = true; });
+      play(tl.k); fb.textContent = "¡Sí!"; fb.className = "feedback ok"; left--;
+      if (!left){ const secs = Math.round((Date.now() - t0) / 1000); g.remove(); fb.remove(); finish(p, "¡Muy bien! " + secs + (secs === 1 ? " second, " : " seconds, ") + misses + (misses === 1 ? " mistake." : " mistakes."), pairs, closeGame); }
+    } else { misses++; fb.textContent = "Try again"; fb.className = "feedback no"; }
+    sel.b.classList.remove("sel"); sel = null;
+  };
+  [[colEs, cEs], [colEn, cEn]].forEach(([items, col]) => items.forEach(tl => {
+    const b = el("button", "tile" + (tl.es ? " es" : ""), tl.t); b.type = "button";
+    b.addEventListener("click", () => tap(b, tl));
+    col.appendChild(b);
+  }));
+  g.append(cEs, cEn);
+  p.append(g, fb);
+}
+
+function listen(){
+  const p = shell(area(), "Escucha", closeGame);
+  p.appendChild(el("p", "center", "Loading audio…"));
+  Promise.all(pool().map(w => probe(w.file))).then(() => {
+    const ready = pool().filter(w => audioSrc[w.file]);
+    if (ready.length < 4){
+      area().innerHTML = "";
+      const q = shell(area(), "Escucha", closeGame);
+      q.appendChild(el("p", "center", "My voice recordings for these words are coming soon. Try another game for now!"));
+      return;
+    }
+    // en las opciones se quita el artículo determinado (la maleta → Maleta); en la respuesta se muestra completo (La maleta)
+    const bare = bareEs;
+    const make = () => deal("listen", ready, 10).map(w => {
+      const opts = [bare(w.es)];
+      distractors(w, "es", 8).map(bare).forEach(d => { if (opts.length < 4 && !opts.includes(d)) opts.push(d); });
+      return {sub: "Listen and choose the word you hear.", file: w.file, answer: bare(w.es), full: w.es, choices: shuffle(opts)};
+    });
+    mcq(area(), "Escucha", make(), closeGame, {make});
+  });
+}
+
+/* ---------- ejercicios ---------- */
+const exArea = () => $("#exArea");
+function openEx(name){ $("#exMenu").classList.add("hidden"); exArea().classList.remove("hidden"); ({write, scramble, reverse, tips, context, situation})[name](); playMode(true); }
+function closeEx(){ $("#exMenu").classList.remove("hidden"); exArea().classList.add("hidden"); exArea().innerHTML = ""; playMode(false, $("#exercises")); }
+
+function accepted(w){
+  const base = w.es.split(" / ").flatMap(v => [norm(v), stripArt(norm(v))]).concat([norm(w.es), stripArt(norm(w.es))]);
+  // "Ser majo / maja" acepta "ser majo" y "ser maja"
+  const m = w.es.match(/^(.*?)(\S+) \/ (?:(un|una) )?(\S+)$/); if (m) base.push(norm(m[1] + m[2]), norm((m[3] ? m[1].replace(/(un|una) $/i, "") + m[3] + " " : m[1]) + m[4]));
+  return base;
+}
+function write(){
+  const words = deal("write", pool(), 10); let i = 0, score = 0;
+  const draw = () => {
+    const p = shell(exArea(), "Escribe en español", closeEx);
+    if (i >= words.length){ finish(p, cheer(score / words.length) + " " + score + " / " + words.length, write, closeEx); return; }
+    progress(p, i, words.length, score);
+    const w = words[i];
+    p.appendChild(el("div", "big", w.en));
+    if (w.exen) p.appendChild(el("p", "center", "Example: " + w.exen));
+    const id = "ans" + i;
+    const lab = el("label", "lbl", "Write it in Spanish:"); lab.htmlFor = id;
+    const inp = el("input", "ans"); inp.id = id; inp.autocomplete = "off"; inp.autocapitalize = "none"; inp.spellcheck = false; inp.lang = "es";
+    const fb = el("div", "feedback"); const r = el("div", "row");
+    const check = el("button", "btn", "Check"); check.type = "button";
+    const skip = el("button", "btn alt", "Show answer"); skip.type = "button";
+    const next = () => { i++; draw(); };
+    const done = ok => {
+      inp.disabled = true; check.remove(); skip.remove();
+      fb.className = "feedback " + (ok ? "ok" : "no");
+      fb.textContent = ok ? "¡Correcto! " + w.es : "Answer: " + w.es;
+      if (ok && norm(inp.value) !== norm(w.es) && inp.value.trim().toLowerCase() !== w.es.toLowerCase()) fb.textContent += " (watch the accents!)";
+      const n = el("button", "btn", "Next →"); n.type = "button"; n.addEventListener("click", next); r.append(playBtn(w), n); n.focus();
+    };
+    let tries = 0;
+    const go = () => {
+      if (!inp.value.trim()) return;
+      const ok = accepted(w).includes(norm(inp.value)) || accepted(w).includes(stripArt(norm(inp.value)));
+      if (ok){ score++; done(true); return; }
+      // fallo: pueden volver a intentarlo (o pulsar "Show answer")
+      tries++;
+      fb.className = "feedback no"; fb.textContent = tries === 1 ? "Not quite. Try again!" : "Almost… try once more, or tap Show answer.";
+      inp.classList.remove("shake"); void inp.offsetWidth; inp.classList.add("shake");
+      inp.select(); inp.focus();
+    };
+    inp.addEventListener("input", () => { if (fb.classList.contains("no")){ fb.textContent = ""; fb.className = "feedback"; } });
+    check.addEventListener("click", go); inp.addEventListener("keydown", e => { if (e.key === "Enter"){ e.preventDefault(); go(); } });
+    skip.addEventListener("click", () => done(false));
+    r.append(skip, check);
+    p.append(lab, inp, fb, r); inp.focus();
+  };
+  draw();
+}
+
+function scramble(){
+  const cands = pool().map(w => {
+    const core = stripArt(w.es.toLowerCase()).replace(/[¿?¡!…]/g, "");
+    return (!core.includes(" ") && !core.includes("/") && core.length >= 4 && core.length <= 10) ? {w, core} : null;
+  }).filter(Boolean);
+  const cands0 = (cands.length >= 3 ? cands : ALL.map(w => ({w, core: stripArt(w.es.toLowerCase()).replace(/[¿?¡!…]/g, "")})).filter(x => !x.core.includes(" ") && !x.core.includes("/") && x.core.length >= 4 && x.core.length <= 10));
+  const list = deal("scramble", cands0, 8, x => x.w.file);
+  let i = 0, score = 0;
+  const draw = () => {
+    const p = shell(exArea(), "Ordena las letras", closeEx);
+    if (i >= list.length){ finish(p, cheer(score / list.length) + " " + score + " / " + list.length, scramble, closeEx); return; }
+    progress(p, i, list.length, score);
+    const {w, core} = list[i];
+    p.appendChild(el("p", "center", "Meaning: " + w.en));
+    const letters = [...core]; let mixed = shuffle(letters.map((c, k) => ({c, k})));
+    if (mixed.map(x => x.c).join("") === core) mixed = mixed.reverse();
+    const slots = el("div", "slots"); const pool2 = el("div", "row"); const fb = el("div", "feedback");
+    let built = [];
+    const redraw = () => { slots.innerHTML = ""; built.forEach(x => slots.appendChild(el("div", "slot", x.c))); };
+    mixed.forEach(x => {
+      const b = el("button", "letter", x.c); b.type = "button";
+      b.addEventListener("click", () => {
+        b.classList.add("used"); b.disabled = true; built.push(x); redraw();
+        if (built.length === letters.length){
+          const ok = built.map(y => y.c).join("") === core;
+          if (ok){ score++; reveal(true); return; }
+          // fallo: se vuelven a mezclar las letras y lo intentan otra vez
+          fb.className = "feedback no"; fb.textContent = "Not quite. Try again!";
+          slots.classList.add("shake");
+          setTimeout(() => { slots.classList.remove("shake"); reset(); }, 900);
+        }
+      });
+      pool2.appendChild(b);
+    });
+    const ctr = el("div", "row");
+    const reset = () => { built = []; redraw(); pool2.querySelectorAll("button").forEach(b => { b.disabled = false; b.classList.remove("used"); }); };
+    const undo = el("button", "btn alt", "Start over"); undo.type = "button";
+    undo.addEventListener("click", () => { reset(); fb.textContent = ""; fb.className = "feedback"; });
+    const show = el("button", "btn alt", "Show answer"); show.type = "button";
+    show.addEventListener("click", () => reveal(false));
+    const reveal = ok => {
+      pool2.querySelectorAll("button").forEach(b => { b.disabled = true; });
+      built = [...core].map(c => ({c})); redraw();
+      fb.className = "feedback " + (ok ? "ok" : "no"); fb.textContent = ok ? "¡Correcto! " + w.es : "Answer: " + w.es;
+      undo.remove(); show.remove();
+      const n = el("button", "btn", "Next →"); n.type = "button"; n.addEventListener("click", () => { i++; draw(); });
+      ctr.append(playBtn(w), n);
+    };
+    ctr.append(undo, show);
+    p.append(slots, pool2, fb, ctr);
+  };
+  draw();
+}
+
+function reverse(){
+  const make = () => deal("reverse", pool(), 10).map(w => ({prompt: w.en, answer: w.es, choices: shuffle([w.es, ...distractors(w, "es", 3)])}));
+  mcq(exArea(), "¿Cómo se dice?", make(), closeEx, {make});
+}
+
+function tips(){
+  const make = () => shuffle(TIPS).map(t => ({sub: t.q, answer: t.a ? "True" : "False", choices: ["True", "False"]}));
+  mcq(exArea(), "True or false?", make(), closeEx, {make});
+}
+
+/* frases en contexto: el ejemplo con un hueco; las opciones son las formas usadas en otros ejemplos */
+const gapOf = w => (w.ex.match(/\{([^}]*)\}/) || [])[1];
+function context(){
+  const make = () => deal("context", pool().filter(gapOf), 10).map(w => {
+    const ans = gapOf(w);
+    const others = shuffle(ALL.filter(x => x !== w && gapOf(x) && gapOf(x) !== ans));
+    const opts = [ans, ...others.filter(x => x.topic === w.topic).slice(0, 1).concat(others.filter(x => x.topic !== w.topic)).map(gapOf).filter((v, k, a) => a.indexOf(v) === k).slice(0, 3)];
+    return {sent: w.ex.replace(/\{[^}]*\}/, "_____"), sub: w.exen, answer: ans, full: plain(w.ex), choices: shuffle(opts)};
+  });
+  mcq(exArea(), "Frases en contexto", make(), closeEx, {make});
+}
+/* ¿qué dirías?: situaciones reales (no dependen del tema elegido) */
+function situation(){
+  const make = () => deal("situation", SITUATIONS, 8, x => x.q).map(x => ({sit: x.q, answer: x.a, choices: shuffle([x.a, ...x.w])}));
+  mcq(exArea(), "¿Qué dirías?", make(), closeEx, {make});
+}
+
+/* ---------- init ---------- */
+document.querySelectorAll("[data-game]").forEach(b => b.addEventListener("click", () => openGame(b.dataset.game)));
+document.querySelectorAll("[data-ex]").forEach(b => b.addEventListener("click", () => openEx(b.dataset.ex)));
+buildChips($("#vocabChips"), () => { renderVocab(); syncChips(); });
+buildChips($("#gameChips"), syncChips);
+buildChips($("#exChips"), syncChips);
+function syncChips(){ document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.id === filter))); renderVocab(); }
+renderVocab();
+show(location.hash.slice(1));
+fetch("guia.pdf", {method: "HEAD"}).then(r => { if (!r.ok) $("#pdfLink").classList.add("hidden"); }).catch(() => $("#pdfLink").classList.add("hidden"));
+</script>
+</body>
+</html>

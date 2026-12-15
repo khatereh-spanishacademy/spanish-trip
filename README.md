@@ -21,3 +21,11 @@ Free Spanish travel vocabulary with audio, games and exercises, by [@Spanish_wit
 ## Añadir el PDF
 
 Descarga la guía en PDF desde Claude, llámala `guia.pdf` y súbela al repositorio. El botón *Download the PDF guide* aparece solo cuando el archivo existe.
+
+## Pack B1-B2: Speak Like a Local in Spain
+
+Está en la carpeta `b1` y se ve en `gift.spanishwithkhatereh.com/b1/`.
+
+- Graba cada expresión con el nombre exacto de `b1/LISTA_DE_AUDIOS.txt` (por ejemplo `01-que-guay.m4a`).
+- Súbelos a la carpeta `b1/audio` del repositorio (**Add file › Upload files**).
+- Si quieres un PDF para este pack, llámalo `guia.pdf` y súbelo a la carpeta `b1`.

@@ -1,0 +1,67 @@
+LISTA DE AUDIOS · Speak Like a Local in Spain (B1-B2)
+Graba cada expresión y guarda el archivo con este nombre exacto (.m4a o .mp3).
+Súbelos a la carpeta b1/audio del repositorio.
+
+01 · Reaccionar y opinar
+  01-que-guay.m4a   →   ¡Qué guay!
+  02-mola.m4a   →   Mola
+  03-flipar.m4a   →   Flipar
+  04-que-fuerte.m4a   →   ¡Qué fuerte!
+  05-ni-de-broma.m4a   →   Ni de broma
+  06-me-da-igual.m4a   →   Me da igual
+  07-que-rollo.m4a   →   ¡Qué rollo!
+  08-estar-de-lujo.m4a   →   Estar de lujo
+
+02 · Hablar de la gente
+  09-tio-tia.m4a   →   Tío / tía
+  10-ser-un-crack.m4a   →   Ser un crack
+  11-ser-majo-maja.m4a   →   Ser majo / maja
+  12-ser-un-pesado-una-pesada.m4a   →   Ser un pesado / una pesada
+  13-tener-mala-leche.m4a   →   Tener mala leche
+  14-estar-como-una-cabra.m4a   →   Estar como una cabra
+  15-tener-mucha-cara.m4a   →   Tener mucha cara
+
+03 · Cómo te sientes
+  16-estar-hasta-las-narices.m4a   →   Estar hasta las narices
+  17-buen-rollo.m4a   →   Buen rollo
+  18-estar-hecho-polvo.m4a   →   Estar hecho polvo
+  19-estar-de-bajon.m4a   →   Estar de bajón
+  20-estar-en-las-nubes.m4a   →   Estar en las nubes
+  21-estar-mosqueado-mosqueada.m4a   →   Estar mosqueado / mosqueada
+  22-estar-flipando.m4a   →   Estar flipando
+
+04 · Planes y quedar
+  23-quedar.m4a   →   Quedar
+  24-te-apuntas.m4a   →   ¿Te apuntas?
+  25-ir-de-canas.m4a   →   Ir de cañas
+  26-salir-de-fiesta.m4a   →   Salir de fiesta
+  27-pasarlo-bomba.m4a   →   Pasarlo bomba
+  28-hacer-puente.m4a   →   Hacer puente
+  29-hacer-un-bote.m4a   →   Hacer un bote
+
+05 · Dinero y trabajo
+  30-la-pasta.m4a   →   La pasta
+  31-estar-a-dos-velas.m4a   →   Estar a dos velas
+  32-costar-un-ojo-de-la-cara.m4a   →   Costar un ojo de la cara
+  33-ser-un-chollo.m4a   →   Ser un chollo
+  34-estar-tirado.m4a   →   Estar tirado
+  35-currar.m4a   →   Currar
+  36-tirar-la-casa-por-la-ventana.m4a   →   Tirar la casa por la ventana
+
+06 · Muletillas del día a día
+  37-anda.m4a   →   ¡Anda!
+  38-pues-nada.m4a   →   Pues nada
+  39-o-sea.m4a   →   O sea
+  40-en-plan.m4a   →   En plan
+  41-que-va.m4a   →   ¡Qué va!
+  42-ya-ves.m4a   →   Ya ves
+  43-vaya-tela.m4a   →   Vaya tela
+
+07 · Expresiones con imagen
+  44-ser-pan-comido.m4a   →   Ser pan comido
+  45-estar-en-el-quinto-pino.m4a   →   Estar en el quinto pino
+  46-dar-la-lata.m4a   →   Dar la lata
+  47-meter-la-pata.m4a   →   Meter la pata
+  48-ponerse-las-pilas.m4a   →   Ponerse las pilas
+  49-tomar-el-pelo.m4a   →   Tomar el pelo
+  50-no-pegar-ojo.m4a   →   No pegar ojo
