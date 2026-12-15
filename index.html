@@ -270,6 +270,19 @@ const bareEn = en => en.split(" / ").map(v => v.replace(/^the /i, "")).join(" / 
 
 let filter = "all";
 const pool = () => filter === "all" ? ALL : ALL.filter(w => w.topic === filter);
+/* reparto sin repetir: cada juego recorre todas las palabras antes de volver a usar una.
+   Se guarda en el navegador para que la siguiente visita siga por donde iba. */
+const DECKS = (() => { try { return JSON.parse(localStorage.getItem("decks") || "{}"); } catch(e){ return {}; } })();
+function deal(game, list, n, id = x => x.file){
+  const key = game + ":" + filter, ids = list.map(id), byId = new Map(list.map(x => [id(x), x]));
+  let q = (DECKS[key] || []).filter(k => byId.has(k)), out = [];
+  while (out.length < Math.min(n, list.length)){
+    if (!q.length){ const used = new Set(out.map(id)); q = shuffle(ids.filter(k => !used.has(k))); if (!q.length) break; }
+    out.push(byId.get(q.shift()));
+  }
+  DECKS[key] = q; try { localStorage.setItem("decks", JSON.stringify(DECKS)); } catch(e){}
+  return out;
+}
 
 function buildChips(box, onChange){
   box.innerHTML = "";
@@ -423,16 +436,17 @@ function mcq(container, title, items, back, opts){
 }
 function distractors(w, key, n){
   const others = shuffle(ALL.filter(x => x !== w && x[key] !== w[key]));
-  const same = others.filter(x => x.topic === w.topic);
-  return shuffle([...same, ...others]).filter((x, idx, arr) => arr.findIndex(y => y[key] === x[key]) === idx).slice(0, n).map(x => x[key]);
+  // como mucho una opción del mismo tema; el resto, de cualquier tema, para que no salgan siempre las mismas
+  const same = others.filter(x => x.topic === w.topic).slice(0, 1);
+  return shuffle([...same, ...others.filter(x => x.topic !== w.topic)]).filter((x, idx, arr) => arr.findIndex(y => y[key] === x[key]) === idx).slice(0, n).map(x => x[key]);
 }
 function quiz(){
-  const make = () => shuffle(pool()).slice(0, 10).map(w => ({prompt: w.es, answer: w.en, choices: shuffle([w.en, ...distractors(w, "en", 3)])}));
+  const make = () => deal("quiz", pool(), 10).map(w => ({prompt: w.es, answer: w.en, choices: shuffle([w.en, ...distractors(w, "en", 3)])}));
   mcq(area(), "Quiz", make(), closeGame, {make});
 }
 
 function pairs(){
-  const words = shuffle(pool()).slice(0, 6);
+  const words = deal("pairs", pool(), 6);
   // dos columnas: español a la izquierda, inglés a la derecha (cada una en su propio orden)
   const colEs = shuffle(words.map(w => ({k: w.file, t: bareEs(w.es), es: true})));
   const colEn = shuffle(words.map(w => ({k: w.file, t: bareEn(w.en), es: false})));
@@ -475,7 +489,7 @@ function listen(){
     }
     // en las opciones se quita el artículo determinado (la maleta → Maleta); en la respuesta se muestra completo (La maleta)
     const bare = bareEs;
-    const make = () => shuffle(ready).slice(0, 10).map(w => {
+    const make = () => deal("listen", ready, 10).map(w => {
       const opts = [bare(w.es)];
       distractors(w, "es", 8).map(bare).forEach(d => { if (opts.length < 4 && !opts.includes(d)) opts.push(d); });
       return {sub: "Listen and choose the word you hear.", file: w.file, answer: bare(w.es), full: w.es, choices: shuffle(opts)};
@@ -493,7 +507,7 @@ function accepted(w){
   return w.es.split(" / ").flatMap(v => [norm(v), stripArt(norm(v))]).concat([norm(w.es), stripArt(norm(w.es))]);
 }
 function write(){
-  const words = shuffle(pool()).slice(0, 10); let i = 0, score = 0;
+  const words = deal("write", pool(), 10); let i = 0, score = 0;
   const draw = () => {
     const p = shell(exArea(), "Escribe en español", closeEx);
     if (i >= words.length){ finish(p, cheer(score / words.length) + " " + score + " / " + words.length, write, closeEx); return; }
@@ -539,7 +553,8 @@ function scramble(){
     const core = stripArt(w.es.toLowerCase()).replace(/[¿?¡!…]/g, "");
     return (!core.includes(" ") && !core.includes("/") && core.length >= 4 && core.length <= 10) ? {w, core} : null;
   }).filter(Boolean);
-  const list = shuffle(cands.length >= 3 ? cands : ALL.map(w => ({w, core: stripArt(w.es.toLowerCase()).replace(/[¿?¡!…]/g, "")})).filter(x => !x.core.includes(" ") && !x.core.includes("/") && x.core.length >= 4 && x.core.length <= 10)).slice(0, 8);
+  const cands0 = (cands.length >= 3 ? cands : ALL.map(w => ({w, core: stripArt(w.es.toLowerCase()).replace(/[¿?¡!…]/g, "")})).filter(x => !x.core.includes(" ") && !x.core.includes("/") && x.core.length >= 4 && x.core.length <= 10));
+  const list = deal("scramble", cands0, 8, x => x.w.file);
   let i = 0, score = 0;
   const draw = () => {
     const p = shell(exArea(), "Ordena las letras", closeEx);
@@ -588,7 +603,7 @@ function scramble(){
 }
 
 function reverse(){
-  const make = () => shuffle(pool()).slice(0, 10).map(w => ({prompt: w.en, answer: w.es, choices: shuffle([w.es, ...distractors(w, "es", 3)])}));
+  const make = () => deal("reverse", pool(), 10).map(w => ({prompt: w.en, answer: w.es, choices: shuffle([w.es, ...distractors(w, "es", 3)])}));
   mcq(exArea(), "¿Cómo se dice?", make(), closeEx, {make});
 }
 
