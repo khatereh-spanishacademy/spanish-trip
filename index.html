@@ -131,6 +131,8 @@ footer b{color:var(--ink)}
 .flinks{display:inline-flex;gap:10px;margin:6px 0}
 .flinks a{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:4px 14px;font-weight:700;text-decoration:none;color:var(--ink);box-shadow:0 3px 0 var(--ink);line-height:1.5}
 </style>
+<!-- Estadísticas sin cookies (GoatCounter) -->
+<script data-goatcounter="https://spanishwithkhatereh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body class="home">
 <header class="cover">
@@ -613,8 +615,11 @@ function tips(){
 }
 
 /* ---------- init ---------- */
-document.querySelectorAll("[data-game]").forEach(b => b.addEventListener("click", () => openGame(b.dataset.game)));
-document.querySelectorAll("[data-ex]").forEach(b => b.addEventListener("click", () => openEx(b.dataset.ex)));
+/* estadísticas: cuenta qué juegos y ejercicios se abren (sin cookies) */
+const PACK = location.pathname.includes("/b1") ? "b1" : "a1";
+function track(kind, name){ try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: PACK + "-" + kind + "-" + name, title: PACK.toUpperCase() + " · " + kind + " · " + name, event: true}); } catch(e){} }
+document.querySelectorAll("[data-game]").forEach(b => b.addEventListener("click", () => { track("juego", b.dataset.game); openGame(b.dataset.game); }));
+document.querySelectorAll("[data-ex]").forEach(b => b.addEventListener("click", () => { track("ejercicio", b.dataset.ex); openEx(b.dataset.ex); }));
 buildChips($("#vocabChips"), () => { renderVocab(); syncChips(); });
 buildChips($("#gameChips"), syncChips);
 buildChips($("#exChips"), syncChips);
